@@ -15,8 +15,8 @@ Rutas - Activas
 * 24 de diciembre - Vía España - Albrook 
 * 24 de diciembre - Vía España - Plaza Concordia 
 * 24 de diciembre interna - circular 
-* Albrook - Amador 
-* Albrook - Esclusas de Miraflores 
+* Albrook - Amador (PDF2kml)
+* Albrook - Esclusas de Miraflores (PDF2kml)
 * Albrook - Vía España - Balboa 
 * Alcalde Díaz - Corredor Norte - Albrook 
 * Alcalde Díaz - Transístmica 
@@ -119,8 +119,8 @@ Rutas - Activas
 * Multiplaza - Cinta Costera - Mercado de Mariscos 
 * Pacora - Corredor Sur - Albrook 
 * Paitilla - Plaza Edison - Vía Brasil 
-* Panamá Viejo - Ave. Balboa 
-* Panamá Viejo - Ave. Balboa - Albrook 
+* Panamá Viejo - Ave. Balboa (== Panamá Viejo - Ave. Balboa - Mercado de Mariscos BORRAR)
+* Panamá Viejo - Ave. Balboa - Albrook (== Panamá Viejo - Ave. Balboa - Mercado de Mariscos BORRAR)
 * Panamá Viejo - Ave. Balboa - Mercado de Mariscos 
 * Panamá Viejo - Vía Porras - Albrook 
 * Parque Real - Corredor Sur - Albrook 
@@ -151,7 +151,7 @@ Rutas - Activas
 * San Joaquín - Transístmica - Cervecería Nacional 
 * San Joaquín - Vía España - Albrook 
 * San Joaquín - Vía España - Plaza Concordia 
-* San Pedro - Circular 
+* San Pedro - Circular (PDF2kml)
 * San Pedro - Corredor Sur - Estación Marañón 
 * San Pedro - Vía España 
 * San Pedro - Vía España - Albrook 
@@ -201,4 +201,3 @@ Rutas - Activas
 * Vía España - Federico Boyd 
 * Villa Rica - 12 de Octubre - Vía Porras 
 * Villa Rica - Vía España 
-
