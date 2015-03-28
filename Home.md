@@ -33,7 +33,7 @@ Rutas - Activas
 * Chilibre Interno - Transístmica 
 * Chilibre Interno - Transístmica - Albrook 
 * Chilibre Interno - Transístmica - Cervecería Nacional 
-* Chorrillo - Estación Marañón 
+* Chorrillo - Estación Marañón (== El Chorrillo - Estación Marañón BORRAR) 
 * Ciudad Bolívar - Corredor Norte - Albrook 
 * Ciudad Bolívar - Tumba Muerto 
 * Ciudad Bolívar - Tumba Muerto - Cervecería Nacional 
@@ -58,7 +58,7 @@ Rutas - Activas
 * Don Bosco - Vía España - Albrook 
 * Don Bosco - Vía España - Plaza Concordia 
 * El Cangrejo - U. de Panamá - CSS 
-* El Chorrillo - Estación Marañón 
+* El Chorrillo - Estación Marañón (RENOMBRAR a Estación de Marañón - El Chorrillo, por donde empieza)
 * El Dorado - Bethania - Av. La Paz 
 * El Poderoso - Cerro Batea - Mano de Piedra - Transfer 
 * El Valle - Corredor Norte - Albrook 
@@ -84,6 +84,8 @@ Rutas - Activas
 * Estación Parador - Vía España - Albrook 
 * Estación Vía Argentina – Plaza Edison – El Carmen 
 * Estación Vía Argentina – Vía Brasil – Punta Pacífica 
+  * Paradas IDAAN, Ave Samuel Lewis Confuso. Revisar
+
 * Felipillo - Corredor Sur - Albrook 
 * Felipillo - Vía España - Albrook 
 * Felipillo - Vía España - Plaza Concordia 
