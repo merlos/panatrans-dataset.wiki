@@ -135,7 +135,7 @@ Rutas - Activas
 * Pedregal - Vía España 
 * Pedregal - Vía España - Albrook 
 * Pedregal - Vía España - Plaza Concordia 
-* Punta Pacífica - Vía Brasil - Estación Vía Argentina 
+* Punta Pacífica - Vía Brasil - Estación Vía Argentina (== Estación Vía Argentina - Vía Brasil - Punta Pacífica)
 * Ruta Transfer - Estación Parador - Don Bosco 
 * Ruta Transfer - Estación Parador - Tumba Muerto - Albrook 
 * Ruta Transfer - Estación Parador - Vía España - Albrook 
