@@ -2,8 +2,12 @@
 
 En este wiki se resume el estado de las rutas y paradas de panatrans.
 
-Rutas - Activas
+Tip:
+Para ver los PDF de las rutas
+* http://www.mibus.com.pa/wp-content/uploads/2014/05/
+* http://www.mibus.com.pa/wp-content/uploads/2014/02/
 
+Rutas - Activas
 * Gran Estación - Vía España - Albrook 
 * 24 de diciembre - Transístmica 
 * 24 de diciembre - Transístmica - Albrook 
@@ -15,8 +19,10 @@ Rutas - Activas
 * 24 de diciembre - Vía España - Albrook 
 * 24 de diciembre - Vía España - Plaza Concordia 
 * 24 de diciembre interna - circular 
-* Albrook - Amador (PDF2kml)
-* Albrook - Esclusas de Miraflores (PDF2kml)
+* Albrook - Amador 
+  * (PDF2kml)
+* Albrook - Esclusas de Miraflores 
+  * (PDF2kml)
 * Albrook - Vía España - Balboa 
 * Alcalde Díaz - Corredor Norte - Albrook 
 * Alcalde Díaz - Transístmica 
@@ -26,6 +32,7 @@ Rutas - Activas
 * Alcalde Díaz - Vía España - Albrook 
 * Alcalde Díaz - Vía España - Plaza Concordia 
 * Calle 12 - Ave. B - Estación Marañón 
+  * (PDF 2 kml)
 * Chilibre - Autopista - Albrook 
 * Chilibre - Transístmica 
 * Chilibre - Transístmica - Albrook 
@@ -33,11 +40,14 @@ Rutas - Activas
 * Chilibre Interno - Transístmica 
 * Chilibre Interno - Transístmica - Albrook 
 * Chilibre Interno - Transístmica - Cervecería Nacional 
-* Chorrillo - Estación Marañón (== El Chorrillo - Estación Marañón BORRAR) 
+* Chorrillo - Estación Marañón 
+  * PDF2kml
+  * BORRAR (== El Chorrillo - Estación Marañón) 
 * Ciudad Bolívar - Corredor Norte - Albrook 
 * Ciudad Bolívar - Tumba Muerto 
 * Ciudad Bolívar - Tumba Muerto - Cervecería Nacional 
 * Ciudad del Saber - Albrook 
+  * PDF2kml
 * Concepción - Circular 
 * Concepción - Via España 
 * Concepción - Vía España - Albrook 
@@ -58,9 +68,14 @@ Rutas - Activas
 * Don Bosco - Vía España - Albrook 
 * Don Bosco - Vía España - Plaza Concordia 
 * El Cangrejo - U. de Panamá - CSS 
-* El Chorrillo - Estación Marañón (RENOMBRAR a Estación de Marañón - El Chorrillo, por donde empieza)
+   * __CIRCULAR__ 
+   * BORRAR ( == Estación del Metro de la Iglesia del Carmen – Universidad de Panamá – El Cangrejo) 
+* El Chorrillo - Estación Marañón 
+   * RENOMBRAR ( a "Estación de Marañón - El Chorrillo", por donde empieza)
 * El Dorado - Bethania - Av. La Paz 
 * El Poderoso - Cerro Batea - Mano de Piedra - Transfer 
+   * PDF2kml
+   * ¿uno o dos trayectos?
 * El Valle - Corredor Norte - Albrook 
 * El Valle - Transístmica 
 * El Valle - Transístmica - Albrook 
@@ -69,6 +84,8 @@ Rutas - Activas
 * El Valle - Vía España - Albrook 
 * El Valle - Vía España - Plaza Concordia 
 * Estación del Metro de la Iglesia del Carmen – Universidad de Panamá – El Cangrejo 
+  * PDF 2 kml
+  * Renombrar a Metro Iglesia del Carmen - Universidad de Panamá - El Cangrejo
 * Estación La Cabima - Alcalde Díaz - Ciudad Bolívar - Circular 
 * Estación La Cabima - Autopista - Albrook 
 * Estación La Cabima - Chilibre Interna - Circular 
@@ -85,7 +102,6 @@ Rutas - Activas
 * Estación Vía Argentina – Plaza Edison – El Carmen 
 * Estación Vía Argentina – Vía Brasil – Punta Pacífica 
   * Paradas IDAAN, Ave Samuel Lewis Confuso. Revisar
-
 * Felipillo - Corredor Sur - Albrook 
 * Felipillo - Vía España - Albrook 
 * Felipillo - Vía España - Plaza Concordia 
@@ -121,8 +137,10 @@ Rutas - Activas
 * Multiplaza - Cinta Costera - Mercado de Mariscos 
 * Pacora - Corredor Sur - Albrook 
 * Paitilla - Plaza Edison - Vía Brasil 
-* Panamá Viejo - Ave. Balboa (== Panamá Viejo - Ave. Balboa - Mercado de Mariscos BORRAR)
-* Panamá Viejo - Ave. Balboa - Albrook (== Panamá Viejo - Ave. Balboa - Mercado de Mariscos BORRAR)
+* Panamá Viejo - Ave. Balboa 
+   * BORRAR (== Panamá Viejo - Ave. Balboa - Mercado de Mariscos)
+* Panamá Viejo - Ave. Balboa - Albrook 
+   * ¿BORRAR? PDF repetido (== Panamá Viejo - Ave. Balboa - Mercado de Mariscos ) 
 * Panamá Viejo - Ave. Balboa - Mercado de Mariscos 
 * Panamá Viejo - Vía Porras - Albrook 
 * Parque Real - Corredor Sur - Albrook 
@@ -137,7 +155,9 @@ Rutas - Activas
 * Pedregal - Vía España 
 * Pedregal - Vía España - Albrook 
 * Pedregal - Vía España - Plaza Concordia 
-* Punta Pacífica - Vía Brasil - Estación Vía Argentina (== Estación Vía Argentina - Vía Brasil - Punta Pacífica)
+* Punta Pacífica - Vía Brasil - Estación Vía Argentina 
+   * BORRAR (== Estación Vía Argentina - Vía Brasil - Punta Pacífica)
+   * DUDA ¿Qué pone en el cartel del bus "Vía Argentina" o "Estación Vía Argentina"?
 * Ruta Transfer - Estación Parador - Don Bosco 
 * Ruta Transfer - Estación Parador - Tumba Muerto - Albrook 
 * Ruta Transfer - Estación Parador - Vía España - Albrook 
