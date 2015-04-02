@@ -16,8 +16,8 @@ Para una mejor legibilidad habrá 1 espacio en blanco entre los guiones " - ".
 Como norma general a una ruta se le asigna el mismo nombre que le ha asignado Metrobus en su web (si es que lo han publicado (a veces tardan varios meses desde que se inicia la ruta hasta que lo citan). Una excepción a esta norma se da en las rutas circulares o en las que sólo tiene un trayecto. En este caso, siempre se pondrá el nombre de la estación de la que se parte en primer lugar. Por ejemplo. Un nombre de la ruta asignado por Metrobus es "Chorrillo - Estación de Marañón" es una ruta circular que sale y termina en la Estación de Marañón. Por tanto, el nombre que le asignaremos en Panatrans será "Estación de Marañón - Chorrillo". 
 
 En los nombres de las rutas se intentará evitar el uso de abreviaturas. Ejemplos:
-   * Mal: U de Panamá, Est. Iglesia del Carmen
-   * Bien: Universidad de Panamá, Est. Iglesia del Carmen. 
+   * Mal: U de Panamá, Est. M. Iglesia del Carmen
+   * Bien: Universidad de Panamá, Estación de Metro Iglesia del Carmen. 
 
 Los nombres de las rutas estarán capitalizadas, es decir, se usará mayúscula en la primera letra de cada palabra a excepción de artículos, preposiciones, etc. También se utilizarán las tildes. Ejemplos:
   * Mal: estacion de metro iglesia del carmen, ESTACIÓN DE METRO IGLESIA DEL CARMEN, Estacion De Metro Iglesia Del Carmen
