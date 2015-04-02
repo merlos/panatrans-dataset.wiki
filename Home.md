@@ -1,5 +1,7 @@
-#Wiki del Dataset de www.panatrans.org
+# Documentación de Panatrans
+Este wiki recopila documentación útil para aquellos que quieran colaborar con el proyecto www.panatrans.org
 
+## Acerca de
 Panatrans comprende la información de las paradas y rutas de los medios de transporte público de Panamá. Está creada por una comunidad de usuarios que de forma colaborativa aportan y actualizan los datos.
 
 ## Reglas y convenciones
