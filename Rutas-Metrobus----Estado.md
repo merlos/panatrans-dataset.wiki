@@ -1,6 +1,4 @@
-# panatrans-wiki 
-
-En este wiki resume el estado de las rutas de panatrans.
+En esta página se resume el estado de las rutas de la web www.panatrans.org
 
 Los PDF de las rutas se pueden ver en http://www.mibus.com.pa/rutas/
 Si el enlace dentro de la web de mibus está mal. Se puede buscar el PDF en:
