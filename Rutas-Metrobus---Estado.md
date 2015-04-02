@@ -1,0 +1,236 @@
+# panatrans-wiki 
+
+En este wiki resume el estado de las rutas de panatrans.
+
+Los PDF de las rutas se pueden ver en http://www.mibus.com.pa/rutas/
+Si el enlace dentro de la web de mibus está mal. Se puede buscar el PDF en:
+* http://www.mibus.com.pa/wp-content/uploads/2014/05/
+* http://www.mibus.com.pa/wp-content/uploads/2014/02/
+
+## Rutas - Activas
+* Gran Estación - Vía España - Albrook 
+* 24 de diciembre - Transístmica 
+* 24 de diciembre - Transístmica - Albrook 
+* 24 de diciembre - Transístmica - Cervecería Nacional 
+* 24 de diciembre - Tumba Muerto 
+* 24 de diciembre - Tumba Muerto - Albrook 
+* 24 de diciembre - Tumba Muerto - Cervecería Nacional 
+* 24 de diciembre - Vía España 
+* 24 de diciembre - Vía España - Albrook 
+* 24 de diciembre - Vía España - Plaza Concordia 
+* 24 de diciembre interna - circular 
+* Albrook - Amador 
+  * Trayectos: (2x)
+* Albrook - Esclusas de Miraflores 
+  * Trayectos: (2x) 
+  * Paradas incluidas
+
+* Albrook - Vía España - Balboa 
+* Alcalde Díaz - Corredor Norte - Albrook 
+* Alcalde Díaz - Transístmica 
+* Alcalde Díaz - Transístmica - Albrook 
+* Alcalde Díaz - Transístmica - Cervecería Nacional 
+* Alcalde Díaz - Vía España 
+* Alcalde Díaz - Vía España - Albrook 
+* Alcalde Díaz - Vía España - Plaza Concordia 
+* Calle 12 - Ave. B - Estación Marañón 
+  * Todas las paradas de la ruta ya en dataset
+
+* Chilibre - Autopista - Albrook 
+* Chilibre - Transístmica 
+* Chilibre - Transístmica - Albrook 
+* Chilibre Interno - Autopista - Albrook 
+* Chilibre Interno - Transístmica 
+* Chilibre Interno - Transístmica - Albrook 
+* Chilibre Interno - Transístmica - Cervecería Nacional 
+* Chorrillo - Estación Marañón 
+  * Todas las paradas añadidas
+  * BORRAR (== El Chorrillo - Estación Marañón)
+ 
+* Ciudad Bolívar - Corredor Norte - Albrook 
+* Ciudad Bolívar - Tumba Muerto 
+* Ciudad Bolívar - Tumba Muerto - Cervecería Nacional 
+* Ciudad del Saber - Albrook 
+  * PDF2kml
+* Concepción - Circular 
+* Concepción - Via España 
+* Concepción - Vía España - Albrook 
+* Concepción - Vía España - Plaza Concordia 
+* Corredor Norte - El Valle - Albrook 
+* Corredor Norte - Los Andes - Albrook 
+* Corredor Norte - Mano de Piedra - Albrook 
+* Corredor Norte - Torrijos Carter - Albrook 
+* Corredor Sur - Don Bosco - Mercado del Marisco 
+* Corredor Sur - Felipillo - Albrook 
+* Corredor Sur - Pacora - Albrook 
+* Corredor Sur - San Pedro - Ancón 
+* Don Bosco - Corredor Sur - Estación Marañón 
+* Don Bosco - Transístmica 
+* Don Bosco - Transístmica - Albrook 
+* Don Bosco - Transístmica - Cervecería Nacional 
+* Don Bosco - Vía España 
+* Don Bosco - Vía España - Albrook 
+* Don Bosco - Vía España - Plaza Concordia 
+* El Cangrejo - U. de Panamá - CSS 
+   * Trayectos (1x circular) 
+   * BORRAR ( == Estación del Metro de la Iglesia del Carmen – Universidad de Panamá – El Cangrejo) 
+* El Chorrillo - Estación Marañón 
+   * RENOMBRAR ( a "Estación de Marañón - El Chorrillo", por donde empieza)
+
+* El Dorado - Bethania - Av. La Paz 
+* El Poderoso - Cerro Batea - Mano de Piedra - Transfer 
+   * stops: Verificado
+   * DUDA Trayectos: ¿uno o dos?
+   * Paradas de trayectos: Pendiente
+* El Valle - Corredor Norte - Albrook 
+* El Valle - Transístmica 
+* El Valle - Transístmica - Albrook 
+* El Valle - Transístmica - Cervecería Nacional 
+* El Valle - Vía España 
+* El Valle - Vía España - Albrook 
+* El Valle - Vía España - Plaza Concordia 
+* Estación del Metro de la Iglesia del Carmen – Universidad de Panamá – El Cangrejo 
+  * Stops: Verificadas 
+  * RENOMBRAR a "Estación de Metro Iglesia del Carmen - Universidad de Panamá - El Cangrejo"
+* Estación La Cabima - Alcalde Díaz - Ciudad Bolívar - Circular 
+* Estación La Cabima - Autopista - Albrook 
+* Estación La Cabima - Chilibre Interna - Circular 
+* Estación La Cabima - Corredor Norte - Abrook 
+* Estación La Cabima - Gran Estación 
+* Estación La Cabima - Transístmica - Directo - Albrook 
+* Estación La Cabima - Tumba Muerto - Directo - Albrook 
+* Estación La Cabima - Vía España - Directo - Albrook 
+* Estación Marañón - Albrook - Circular 
+* Estación Marañón - Teatro Balboa 
+* Estación Parador - Don Bosco - Corredor Sur - Estación Marañón 
+* Estación Parador - Llano Bonito - Corredor Sur - Estación Marañon 
+* Estación Parador - Vía España - Albrook 
+* Estación Vía Argentina – Plaza Edison – El Carmen 
+* Estación Vía Argentina – Vía Brasil – Punta Pacífica 
+  * Paradas IDAAN, Ave Samuel Lewis Confuso. Revisar
+* Felipillo - Corredor Sur - Albrook 
+* Felipillo - Vía España - Albrook 
+* Felipillo - Vía España - Plaza Concordia 
+* Gran Estación - Santa Librada - Torrijos Carter - Ruta Transfer 
+* Gran Estación - Torrijos Carter - Santa Librada - Ruta Transfer 
+* Gran Estación - Transístmica - Albrook 
+* La Doña - Corredor Sur - Albrook 
+* Los Andes - Corredor Norte - Albrook 
+* Los Andes - Tumba Muerto 
+* Los Andes - Tumba Muerto - Albrook 
+* Los Andes - Tumba Muerto - Cervecería Nacional 
+* Los Andes - Vía España 
+* Los Andes - Vía España - Albrook 
+* Los Andes - Vía España - Plaza Concordia 
+* Los Caobos - Corredor Sur - Estación Marañón 
+* Mañanitas - Corredor Sur - Albrook 
+* Mañanitas - Gran Estación 
+* Mañanitas - Hora Valle - Albrook 
+* Mañanitas - Tumba Muerto 
+* Mañanitas - Tumba Muerto - Cervecería Nacional 
+* Mañanitas - Tumba Muerto -Albrook 
+* Mañanitas - Vía España 
+* Mañanitas - Vía España - Albrook 
+* Mañanitas - Vía España - Plaza Concordia 
+* Mano de Piedra - Corredor Norte - Albrook 
+* Mano de Piedra - Transístmica 
+* Mano de Piedra - Transístmica - Albrook 
+* Mano de Piedra - Transístmica - Cervecería Nacional 
+* Mano de Piedra - Tumba Muerto - Albrook 
+* Mano de Piedra - Vía España 
+* Mano de Piedra - Vía España - Albrook 
+* Mano de Piedra - Vía España - Plaza Concordia 
+* Multiplaza - Cinta Costera - Mercado de Mariscos 
+* Pacora - Corredor Sur - Albrook 
+* Paitilla - Plaza Edison - Vía Brasil 
+* Panamá Viejo - Ave. Balboa 
+   * BORRAR (== Panamá Viejo - Ave. Balboa - Mercado de Mariscos)
+
+* Panamá Viejo - Ave. Balboa - Albrook 
+   * ¿BORRAR? PDF repetido (== Panamá Viejo - Ave. Balboa - Mercado de Mariscos ) 
+
+* Panamá Viejo - Ave. Balboa - Mercado de Mariscos 
+* Panamá Viejo - Vía Porras - Albrook 
+* Parque Real - Corredor Sur - Albrook 
+* Pedregal - Corredor Sur - Estación Marañón 
+* Pedregal - Corredor Sur - Melchi 
+* Pedregal - Transístmica 
+* Pedregal - Transístmica - Albrook 
+* Pedregal - Transístmica - Cervecería Nacional 
+* Pedregal - Tumba Muerto 
+* Pedregal - Tumba Muerto - Albrook 
+* Pedregal - Tumba Muerto - Cervecería Nacional 
+* Pedregal - Vía España 
+* Pedregal - Vía España - Albrook 
+* Pedregal - Vía España - Plaza Concordia 
+* Punta Pacífica - Vía Brasil - Estación Vía Argentina 
+   * BORRAR (== Estación Vía Argentina - Vía Brasil - Punta Pacífica)
+   * DUDA ¿Qué pone en el cartel del bus "Vía Argentina" o "Estación Vía Argentina"?
+* Ruta Transfer - Estación Parador - Don Bosco 
+* Ruta Transfer - Estación Parador - Tumba Muerto - Albrook 
+* Ruta Transfer - Estación Parador - Vía España - Albrook 
+* Ruta Transfer - Estación Parador -Mañanitas 
+* Ruta Transfer - Estación Parador -Tocumen 
+* Ruta Transfer - Gran Estación - Transístmica - Albrook 
+* Ruta Transfer - Gran Estación - Vía España - Albrook 
+* Ruta Transfer - La Doña - Estación Parador 
+* San Antonio - Corredor Norte - Estación Marañón 
+* San Joaquín - Circular 
+* San Joaquín - Transístmica 
+* San Joaquín - Transístmica - Albrook 
+* San Joaquín - Transístmica - Cervecería Nacional 
+* San Joaquín - Vía España - Albrook 
+* San Joaquín - Vía España - Plaza Concordia 
+* San Pedro - Circular (PDF2kml)
+* San Pedro - Corredor Sur - Estación Marañón 
+* San Pedro - Vía España 
+* San Pedro - Vía España - Albrook 
+* San Pedro - Vía España - Plaza Concordia 
+* Santa Librada - Corredor Norte - Albrook 
+* Santa Librada - Transístmica 
+* Santa Librada - Transístmica - Albrook 
+* Santa Librada - Transístmica - Cervecería Nacional 
+* Santa Librada - Tumba Muerto 
+* Santa Librada - Tumba Muerto - Albrook 
+* Santa Librada - Tumba Muerto - Cervecería Nacional 
+* Santa Librada - Vía España 
+* Santa Librada - Vía España - Albrook 
+* Santa Librada - Vía España - Plaza Concordia 
+* Tocumen - Corredor Sur - Albrook 
+* Tocumen - Transístmica 
+* Tocumen - Transístmica - Albrook 
+* Tocumen - Transístmica - Cervecería Nacional 
+* Tocumen - Tumba Muerto 
+* Tocumen - Tumba Muerto - Albrook 
+* Tocumen - Tumba Muerto - Cervecería Nacional 
+* Tocumen - Vía España 
+* Tocumen - Vía España - Albrook 
+* Tocumen - Vía España - Plaza Concordia 
+* Torrijos Carter - Transístmica - Cervecería Nacional 
+* Torrijos Carter – Corredor Norte - Albrook 
+* Torrijos Carter – Transístmica 
+* Torrijos Carter – Transístmica - Albrook 
+* Torrijos Carter – Tumba Muerto 
+* Torrijos Carter – Tumba Muerto - Albrook 
+* Torrijos Carter – Tumba Muerto - Cervecería Nacional 
+* Torrijos Carter – Vía España 
+* Torrijos Carter – Vía España - Albrook 
+* Torrijos Carter – Vía España - Plaza Concordia 
+* Transfer - Alcalde Díaz - Gran Estación  
+* Transfer - Chilibre - Gran Estación 
+* Veranillo - Transístmica 
+* Veranillo - Transístmica - Albrook 
+* Veranillo - Transístmica - Cervecería Nacional 
+* Veranillo - Tumba Muerto 
+* Veranillo - Tumba Muerto - Albrook 
+* Veranillo - Tumba Muerto - Cervecería Nacional 
+* Veranillo - Tumba Muerto - Directo - Albrook 
+* Veranillo - Vía España 
+* Veranillo - Vía España - Albrook 
+* Veranillo - Vía España - Plaza Concordia 
+* Vía España - Federico Boyd 
+* Villa Rica - 12 de Octubre - Vía Porras 
+* Villa Rica - Vía España 
+
+## Rutas eliminadas
+Estas rutas han sido borradas, por estar duplicadas, por no existir, etc..
