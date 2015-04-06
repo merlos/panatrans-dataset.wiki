@@ -25,8 +25,16 @@ Los nombres de las rutas estarán capitalizadas, es decir, se usará mayúscula 
   * Mal: estacion de metro iglesia del carmen, ESTACIÓN DE METRO IGLESIA DEL CARMEN, Estacion De Metro Iglesia Del Carmen
   * Bien: Estación de Metro Iglesia del Carmen.
 
-### 2. Nombres en las paradas
+#### Rutas de un trayecto, circular o dos trayectos.
+Existen tres tipos de rutas:
 
+ * __Rutas de un sólo trayecto__. Estas rutas comienzan en una parada (A) y terminan otra parada (B), donde se bajan todos los viajeros. Cuando una ruta de un solo trayecto termina, el bus no retorna realiza un trayecto de B a A.
+
+ * __Rutas circulares__. Se podría decir que estas rutas comienzan y terminan en la misma parada. Los viajeros no tienen por qué bajarse en una parada.
+
+ * __Rutas de dos trayectos__. Se dividen en dos. Hay un tramo que comienza en una parada A y terminan en otra parada B (Trayecto de ida). Al llegar a la parada B, todos los viajeros que haya en el bus se bajan. El segundo trayecto va de la parada B a la parada A. Igualmente, al llegar a la parada A, los viajeros han de bajarse.
+
+### 3. Nombres en las paradas
 (Pendiente)
 
 
