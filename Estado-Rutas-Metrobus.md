@@ -5,6 +5,21 @@ Si el enlace dentro de la web de mibus está mal. Se puede buscar el PDF en:
 * http://www.mibus.com.pa/wp-content/uploads/2014/05/
 * http://www.mibus.com.pa/wp-content/uploads/2014/02/
 
+Normalmente el proceso para añadir una ruta será:
+
+1) Comprobar qué tipo de ruta es (circular, 1 trayecto, 2 trayectos) y añadirlos
+2) Revisar que todas las paradas de la ruta ya han sido añadidas.
+   1) Añadir la primera parada a un trip de la ruta (esto se hace para que se muestre el trayecto en la barra lateral cuando se selecciona la parada)
+   2) Seleccionar la parada añadida a la ruta y pinchar sobre el icono PDF
+   3) Revisar que las paradas de la ruta han sido añadidas
+4) Añadir las stop_sequences.  
+
+
+Plantilla de tareas para una ruta:
+* Nombre de la ruta
+  * trips: [1x|2x|circular]
+  * stops: [revisado paradas existen]
+  * stop_sequences: [pendientes|añadidos ida | añadidos retorno]
 ## Rutas - Activas
 * Gran Estación - Vía España - Albrook 
 * 24 de diciembre - Transístmica 
@@ -20,8 +35,9 @@ Si el enlace dentro de la web de mibus está mal. Se puede buscar el PDF en:
 * Albrook - Amador 
   * Trayectos: (2x)
 * Albrook - Esclusas de Miraflores 
-  * Trayectos: (2x) 
-  * Paradas incluidas
+  * Tipo: (2x trayectos) 
+  * Paradas incluidas en stops
+  * 
 
 * Albrook - Vía España - Balboa 
 * Alcalde Díaz - Corredor Norte - Albrook 
