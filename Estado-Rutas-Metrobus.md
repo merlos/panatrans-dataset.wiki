@@ -15,8 +15,8 @@ Normalmente el proceso para completar una ruta será:
    3. Con el PDF superpuesto, revisar que las paradas de la ruta han sido añadidas. Si ves que falta alguna tilde al nombre de una parada, añádelo.
 4. Añadir la secuencia de paradas. Con el mapa superpuesto 
 
-### ¿Qué parada elijo primero? 
-
+### ¿Qué parada elijo como inicio y fin en las rutas circulares? 
+A no ser que sepas que empieza siempre en una parada en particular, en las rutas circulares elige como primera parada parada que aparezca en el nombre. Por ejemplo, en Estación de Metro Vía Argentina - Plaza Edison - El Carmen, elegiremos como primera y última parada "Estación de Metro Vía Argentina".
 
 #### Plantilla de tareas para una ruta
 Plantilla de tareas para una ruta (quitar los corchetes una vez se le asigne un valor y poner en negrita el valor):
