@@ -52,12 +52,12 @@ Ejemplo:
 * 24 de diciembre - Vía España - Albrook 
 * 24 de diciembre - Vía España - Plaza Concordia 
 * 24 de diciembre interna - circular 
-* Albrook - Amador 
+* Albrook - Amador [OK] 
   * trips: 2x
   * stops: revisado paradas existen
   * stop_sequences: añadidos 2x
 
-* Albrook - Esclusas de Miraflores 
+* Albrook - Esclusas de Miraflores [OK]
   * trips: 2x
   * stops: revisado paradas existen
   * stop_sequences: añadidos 2x
@@ -72,11 +72,11 @@ Ejemplo:
 * Alcalde Díaz - Vía España 
 * Alcalde Díaz - Vía España - Albrook 
 * Alcalde Díaz - Vía España - Plaza Concordia 
-* Calle 12 - Ave. B - Estación Marañón
-  => Renombrado a __Estación de Marañón - Calle 12 - Avenida B__
-  * trips: 2x
+* Calle 12 - Ave. B - Estación Marañón [OK]
+  * => Renombrado a __Estación de Marañón - Calle 12 - Avenida B__
+  * trips: 1x Circular
   * stops: revisado paradas existen
-  * stop_sequences: añadidos 2x
+  * stop_sequences: añadidos 1x
 
 * Chilibre - Autopista - Albrook 
 * Chilibre - Transístmica 
@@ -91,12 +91,17 @@ Ejemplo:
 * Ciudad Bolívar - Corredor Norte - Albrook 
 * Ciudad Bolívar - Tumba Muerto 
 * Ciudad Bolívar - Tumba Muerto - Cervecería Nacional 
-* Ciudad del Saber - Albrook 
-  * trips: 1x
+* Ciudad del Saber - Albrook [OK]
+  * trips: 1x (no circular)
   * stops: revisado paradas existen
   * stop_sequences: añadidos 1x
 
 * Concepción - Circular 
+  * trips: 1x (Circular)
+  * stops: revisado paradas existen
+  * stop_sequences: añadidos 1x
+
+
 * Concepción - Via España 
 * Concepción - Vía España - Albrook 
 * Concepción - Vía España - Plaza Concordia 
@@ -116,12 +121,21 @@ Ejemplo:
 * Don Bosco - Vía España - Albrook 
 * Don Bosco - Vía España - Plaza Concordia 
 * El Cangrejo - U. de Panamá - CSS 
-  * BORRADA
+  * BORRADA (=> Repetida "Estación Iglesia del Carmen ...)
 
-* El Chorrillo - Estación Marañón 
-   * RENOMBRADA ( a "Estación de Marañón - El Chorrillo", primero por donde empieza la ruta)
+* El Chorrillo - Estación Marañón [OK]
+  * RENOMBRADA ( a "Estación de Marañón - El Chorrillo", primero por donde empieza la ruta)
+  * trips: 1x (Circular)
+  * stops: revisado paradas existen
+  * stop_sequences: añadidos 1x
+ 
+* El Dorado - Bethania - Av. La Paz  [OK]
+  * RENOMBRADA: El Dorado - Bethanía - Avenida de La Paz
+  * trips: 1x (Circular)
+  * stops: revisado paradas existen
+  * stop_sequences: añadidos 1x
 
-* El Dorado - Bethania - Av. La Paz 
+
 * El Poderoso - Cerro Batea - Mano de Piedra - Transfer 
    * stops: Verificado
    * DUDA Trayectos: ¿uno o dos?
@@ -152,7 +166,11 @@ Ejemplo:
 * Estación Parador - Don Bosco - Corredor Sur - Estación Marañón 
 * Estación Parador - Llano Bonito - Corredor Sur - Estación Marañon 
 * Estación Parador - Vía España - Albrook 
-* Estación Vía Argentina – Plaza Edison – El Carmen 
+* Estación Vía Argentina – Plaza Edison – El Carmen [OK]
+  * trips: 1x circular
+  * stops: revisado paradas existen
+  * stop_sequences: añadidos
+  
 * Estación Vía Argentina – Vía Brasil – Punta Pacífica 
   * Paradas IDAAN, Ave Samuel Lewis Confuso. Revisar
 * Felipillo - Corredor Sur - Albrook 
@@ -278,6 +296,8 @@ Ejemplo:
 * Veranillo - Vía España - Albrook 
 * Veranillo - Vía España - Plaza Concordia 
 * Vía España - Federico Boyd 
+  * BORRADA (==> Paitilla - Plaza Edison - Vía Brasil)
+
 * Villa Rica - 12 de Octubre - Vía Porras 
 * Villa Rica - Vía España 
 
