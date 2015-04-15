@@ -1,21 +1,24 @@
-En esta página se resume el estado de las rutas de la web www.panatrans.org
+En esta página __se resume el estado de las rutas__ de la web www.panatrans.org
 
 Los PDF de las rutas se pueden ver en http://www.mibus.com.pa/rutas/
 Si el enlace dentro de la web de mibus está mal. Se puede buscar el PDF en:
 * http://www.mibus.com.pa/wp-content/uploads/2014/05/
 * http://www.mibus.com.pa/wp-content/uploads/2014/02/
 
-Proceso para añadir los 
+## Proceso para añadir las paradas a una ruta 
 Normalmente el proceso para completar una ruta será:
 
-1. Comprobar qué tipo de ruta es (circular, 1 trayecto, 2 trayectos) y añadirlos
-2. Revisar que todas las paradas de la ruta ya han sido añadidas.
+1. Comprobar qué tipo de ruta es (circular, 1 trayecto, 2 trayectos) y añadir los trayectos
+2. Revisar que todas las paradas de la ruta ya existen en la base de datos:
    1. Añadir la primera parada a un trip de la ruta (esto se hace para que se muestre el trayecto en la barra lateral cuando se selecciona la parada)
-   2. Seleccionar la parada añadida a la ruta y pinchar sobre el icono PDF
-   3. Revisar que las paradas de la ruta han sido añadidas
-4. Añadir las stop_sequences.  
+   2. Seleccionar la parada añadida a la ruta y pinchar sobre el icono PDF (Probablemente haya que recargar la página antes de añadir el PDF)
+   3. Con el PDF superpuesto, revisar que las paradas de la ruta han sido añadidas. Si ves que falta alguna tilde al nombre de una parada, añádelo.
+4. Añadir la secuencia de paradas. Con el mapa superpuesto 
+
+### ¿Qué parada elijo primero? 
 
 
+#### Plantilla de tareas para una ruta
 Plantilla de tareas para una ruta (quitar los corchetes una vez se le asigne un valor y poner en negrita el valor):
 
 * Nombre de la ruta
@@ -33,10 +36,11 @@ Ejemplo:
 * Albrook - Esclusas de Miraflores
  * trips: 1x
  * stops: revisado 
- * stop_sequences: [pendientes| añadidos 2x | añadidos ida | añadidos retorno]
+ * stop_sequences: [pendientes| añadidos 2x | añadidos ida | añadidos retorno]  
  
 
-## Rutas - Activas
+## Rutas
+
 * Gran Estación - Vía España - Albrook 
   * trips: 2x
   * stops: [no revisado | revisado paradas existen]
