@@ -5,23 +5,43 @@ Si el enlace dentro de la web de mibus está mal. Se puede buscar el PDF en:
 * http://www.mibus.com.pa/wp-content/uploads/2014/05/
 * http://www.mibus.com.pa/wp-content/uploads/2014/02/
 
-Normalmente el proceso para añadir una ruta será:
+Proceso para añadir los 
+Normalmente el proceso para completar una ruta será:
 
-1) Comprobar qué tipo de ruta es (circular, 1 trayecto, 2 trayectos) y añadirlos
-2) Revisar que todas las paradas de la ruta ya han sido añadidas.
-   1) Añadir la primera parada a un trip de la ruta (esto se hace para que se muestre el trayecto en la barra lateral cuando se selecciona la parada)
-   2) Seleccionar la parada añadida a la ruta y pinchar sobre el icono PDF
-   3) Revisar que las paradas de la ruta han sido añadidas
-4) Añadir las stop_sequences.  
+1. Comprobar qué tipo de ruta es (circular, 1 trayecto, 2 trayectos) y añadirlos
+2. Revisar que todas las paradas de la ruta ya han sido añadidas.
+   1. Añadir la primera parada a un trip de la ruta (esto se hace para que se muestre el trayecto en la barra lateral cuando se selecciona la parada)
+   2. Seleccionar la parada añadida a la ruta y pinchar sobre el icono PDF
+   3. Revisar que las paradas de la ruta han sido añadidas
+4. Añadir las stop_sequences.  
 
 
-Plantilla de tareas para una ruta:
+Plantilla de tareas para una ruta (quitar los corchetes una vez se le asigne un valor y poner en negrita el valor):
+
 * Nombre de la ruta
   * trips: [1x|2x|circular]
-  * stops: [revisado paradas existen]
+  * stops: [no revisado | revisado paradas existen]
   * stop_sequences: [pendientes|añadidos ida | añadidos retorno]
+
+donde 
+
+  * trips: [1x|2x|circular]: indica qué tipo de ruta es, de 1 trayecto (1x), dos trayectos (2x) o ciruclar.
+  * stops: [revisado paradas existen]. 
+  * stop_sequences: [pendientes|añadidos ida | añadidos retorno]
+
+Ejemplo:
+* Albrook - Esclusas de Miraflores
+ * trips: 1x
+ * stops: revisado 
+ * stop_sequences: [pendientes| añadidos 2x | añadidos ida | añadidos retorno]
+ 
+
 ## Rutas - Activas
 * Gran Estación - Vía España - Albrook 
+  * trips: 2x
+  * stops: [no revisado | revisado paradas existen]
+  * stop_sequences: [pendientes|añadidos ida | añadidos retorno]
+
 * 24 de diciembre - Transístmica 
 * 24 de diciembre - Transístmica - Albrook 
 * 24 de diciembre - Transístmica - Cervecería Nacional 
@@ -33,13 +53,18 @@ Plantilla de tareas para una ruta:
 * 24 de diciembre - Vía España - Plaza Concordia 
 * 24 de diciembre interna - circular 
 * Albrook - Amador 
-  * Trayectos: (2x)
+  * trips: 2x
+  * stops: revisado paradas existen
+  * stop_sequences: añadidos 2x
+
 * Albrook - Esclusas de Miraflores 
-  * Tipo: (2x trayectos) 
-  * Paradas incluidas en stops
-  * 
+  * trips: 2x
+  * stops: revisado paradas existen
+  * stop_sequences: añadidos 2x
 
 * Albrook - Vía España - Balboa 
+  => PDF en mibus.com.pa mal. Aparece el de amador.
+
 * Alcalde Díaz - Corredor Norte - Albrook 
 * Alcalde Díaz - Transístmica 
 * Alcalde Díaz - Transístmica - Albrook 
@@ -47,8 +72,11 @@ Plantilla de tareas para una ruta:
 * Alcalde Díaz - Vía España 
 * Alcalde Díaz - Vía España - Albrook 
 * Alcalde Díaz - Vía España - Plaza Concordia 
-* Calle 12 - Ave. B - Estación Marañón 
-  * Todas las paradas de la ruta ya en dataset
+* Calle 12 - Ave. B - Estación Marañón
+  => Renombrado a __Estación de Marañón - Calle 12 - Avenida B__
+  * trips: 2x
+  * stops: revisado paradas existen
+  * stop_sequences: añadidos 2x
 
 * Chilibre - Autopista - Albrook 
 * Chilibre - Transístmica 
@@ -58,14 +86,16 @@ Plantilla de tareas para una ruta:
 * Chilibre Interno - Transístmica - Albrook 
 * Chilibre Interno - Transístmica - Cervecería Nacional 
 * Chorrillo - Estación Marañón 
-  * Todas las paradas añadidas
-  * BORRAR (== El Chorrillo - Estación Marañón)
+  * BORRADA (== El Chorrillo - Estación Marañón)
  
 * Ciudad Bolívar - Corredor Norte - Albrook 
 * Ciudad Bolívar - Tumba Muerto 
 * Ciudad Bolívar - Tumba Muerto - Cervecería Nacional 
 * Ciudad del Saber - Albrook 
-  * PDF2kml
+  * trips: 1x
+  * stops: revisado paradas existen
+  * stop_sequences: añadidos 1x
+
 * Concepción - Circular 
 * Concepción - Via España 
 * Concepción - Vía España - Albrook 
@@ -86,16 +116,17 @@ Plantilla de tareas para una ruta:
 * Don Bosco - Vía España - Albrook 
 * Don Bosco - Vía España - Plaza Concordia 
 * El Cangrejo - U. de Panamá - CSS 
-   * Trayectos (1x circular) 
-   * BORRAR ( == Estación del Metro de la Iglesia del Carmen – Universidad de Panamá – El Cangrejo) 
+  * BORRADA
+
 * El Chorrillo - Estación Marañón 
-   * RENOMBRAR ( a "Estación de Marañón - El Chorrillo", por donde empieza)
+   * RENOMBRADA ( a "Estación de Marañón - El Chorrillo", primero por donde empieza la ruta)
 
 * El Dorado - Bethania - Av. La Paz 
 * El Poderoso - Cerro Batea - Mano de Piedra - Transfer 
    * stops: Verificado
    * DUDA Trayectos: ¿uno o dos?
    * Paradas de trayectos: Pendiente
+
 * El Valle - Corredor Norte - Albrook 
 * El Valle - Transístmica 
 * El Valle - Transístmica - Albrook 
@@ -104,8 +135,10 @@ Plantilla de tareas para una ruta:
 * El Valle - Vía España - Albrook 
 * El Valle - Vía España - Plaza Concordia 
 * Estación del Metro de la Iglesia del Carmen – Universidad de Panamá – El Cangrejo 
-  * Stops: Verificadas 
-  * RENOMBRAR a "Estación de Metro Iglesia del Carmen - Universidad de Panamá - El Cangrejo"
+  * trips: 2x
+  * stops: revisado paradas existen
+  * stop_sequences: añadidos 2x
+
 * Estación La Cabima - Alcalde Díaz - Ciudad Bolívar - Circular 
 * Estación La Cabima - Autopista - Albrook 
 * Estación La Cabima - Chilibre Interna - Circular 
@@ -157,13 +190,15 @@ Plantilla de tareas para una ruta:
 * Multiplaza - Cinta Costera - Mercado de Mariscos 
 * Pacora - Corredor Sur - Albrook 
 * Paitilla - Plaza Edison - Vía Brasil 
+   
 * Panamá Viejo - Ave. Balboa 
-   * BORRAR (== Panamá Viejo - Ave. Balboa - Mercado de Mariscos)
+   * BORRADA (== Panamá Viejo - Ave. Balboa - Mercado de Mariscos)
 
 * Panamá Viejo - Ave. Balboa - Albrook 
-   * ¿BORRAR? PDF repetido (== Panamá Viejo - Ave. Balboa - Mercado de Mariscos ) 
+   * ¿BORRAR? PDF web mal repetido (== Panamá Viejo - Ave. Balboa - Mercado de Mariscos ) 
 
 * Panamá Viejo - Ave. Balboa - Mercado de Mariscos 
+
 * Panamá Viejo - Vía Porras - Albrook 
 * Parque Real - Corredor Sur - Albrook 
 * Pedregal - Corredor Sur - Estación Marañón 
