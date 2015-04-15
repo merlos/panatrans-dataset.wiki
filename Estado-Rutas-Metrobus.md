@@ -64,7 +64,12 @@ Ejemplo:
   * stops: revisado paradas existen
   * stop_sequences: añadidos 1x
 
-* Chilibre - Autopista - Albrook 
+* Chilibre - Autopista - Albrook [OK]
+  * RENOMBRADA => __Albrook - Autopista - Chilibre__ 
+  * trips: 2x (no seguro)
+  * stops: añadidas (las de la zona de Chilibre no están muy claras...)
+  * stop_sequences: añadidos 2x trayectos.
+ 
 * Chilibre - Transístmica 
 * Chilibre - Transístmica - Albrook 
 * Chilibre Interno - Autopista - Albrook 
