@@ -35,6 +35,29 @@ Existen tres tipos de rutas:
  * __Rutas de dos trayectos__. Se dividen en dos. Hay un tramo que comienza en una parada A y terminan en otra parada B (Trayecto de ida). Al llegar a la parada B, todos los viajeros que haya en el bus se bajan. El segundo trayecto va de la parada B a la parada A. Igualmente, al llegar a la parada A, los viajeros han de bajarse.
 
 ### 3. Nombres en las paradas
-(Pendiente)
+Para los nombres de las paradas se seguirán unas convenciones similares a las de las rutas:
 
+* Nombres capitalizados (Ej: Estación de Metro Vía Argentina)
+* Se intentará seguir la nomenclatura de los PDF de MiBus. 
+* Se evitarán las abreviaturas (Ej: Avenida de La Paz y NO Ave. La Paz)
 
+Se ha observado que los nombres asignados en los PDF son poco consistentes, es decir, en un PDF una parada aparece un nombre y en otro aparece otro esa misma parada aparece con otro. En este caso se intentará valorar qué PDF / ruta es más nuevo y se le asignará el nombre que tenga en ese PDF.
+
+### 4. Proceso para añadir las paradas a una ruta (a partir de la info que proporciona MiBus)
+
+MiBus facilita una serie de PDFs con la información de las rutas. Los PDF de las rutas se pueden ver en http://www.mibus.com.pa/rutas/
+Si el enlace dentro de la web de mibus está mal. Se puede buscar el PDF en:
+* http://www.mibus.com.pa/wp-content/uploads/2014/05/
+* http://www.mibus.com.pa/wp-content/uploads/2014/02/
+
+Normalmente el proceso para completar una ruta será:
+
+1. Comprobar qué tipo de ruta es (circular, 1 trayecto, 2 trayectos) y añadir los trayectos
+2. Revisar que todas las paradas de la ruta ya existen en la base de datos:
+   1. Añadir la primera parada a un trip de la ruta (esto se hace para que se muestre el trayecto en la barra lateral cuando se selecciona la parada)
+   2. Seleccionar la parada añadida a la ruta y pinchar sobre el icono PDF (Probablemente haya que recargar la página antes de añadir el PDF)
+   3. Con el PDF superpuesto, revisar que las paradas de la ruta han sido añadidas. Si ves que falta alguna tilde al nombre de una parada, añádelo.
+4. Añadir la secuencia de paradas. Con el mapa superpuesto 
+
+### ¿Qué parada elijo como inicio y fin en las rutas circulares? 
+A no ser que sepas que empieza siempre en una parada en particular, en las rutas circulares elige como primera parada parada que aparezca en el nombre. Por ejemplo, en Estación de Metro Vía Argentina - Plaza Edison - El Carmen, elegiremos como primera y última parada "Estación de Metro Vía Argentina".
