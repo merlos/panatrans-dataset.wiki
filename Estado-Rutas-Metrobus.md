@@ -163,7 +163,11 @@ Ejemplo:
   * stop_sequences: añadidos
   
 * Estación Vía Argentina – Vía Brasil – Punta Pacífica 
-  * Paradas IDAAN, Ave Samuel Lewis Confuso. Revisar
+  * trips: 1x circular
+  * stops: revisado paradas existen
+  * stop_sequences: añadidos
+  * Paradas IDAAN, Ave Samuel Lewis Confuso => Cuando va Hacia abajo Samuel Lewis, cuando va hacia arriba IDAAN
+
 * Felipillo - Corredor Sur - Albrook 
 * Felipillo - Vía España - Albrook 
 * Felipillo - Vía España - Plaza Concordia 
