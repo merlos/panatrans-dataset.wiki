@@ -255,6 +255,11 @@ Ejemplo:
 * Santa Librada - Vía España - Albrook 
 * Santa Librada - Vía España - Plaza Concordia 
 * Tocumen - Corredor Sur - Albrook 
+  * => RENOMBRADA a __"Albrook - Corredor Sur - Tocumen"__
+  * trips: 2x 
+  * stops: revisado paradas existen
+  * stop_sequences: añadidos
+
 * Tocumen - Transístmica 
 * Tocumen - Transístmica - Albrook 
 * Tocumen - Transístmica - Cervecería Nacional 
