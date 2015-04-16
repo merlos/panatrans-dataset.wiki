@@ -103,6 +103,7 @@ Ejemplo:
 * Corredor Sur - Don Bosco - Mercado del Marisco 
 * Corredor Sur - Felipillo - Albrook 
 * Corredor Sur - Pacora - Albrook 
+ * => REPETIDA (Pacora - Corredor Sur - Albrook)
 * Corredor Sur - San Pedro - Ancón 
 * Don Bosco - Corredor Sur - Estación Marañón 
 * Don Bosco - Transístmica 
@@ -201,7 +202,12 @@ Ejemplo:
 * Mano de Piedra - Vía España - Albrook 
 * Mano de Piedra - Vía España - Plaza Concordia 
 * Multiplaza - Cinta Costera - Mercado de Mariscos 
-* Pacora - Corredor Sur - Albrook 
+* Pacora - Corredor Sur - Albrook [OK]
+  => Renombrada a "Albrook - Corredor Sur - Pacora"
+  * trips: 2x
+  * stops: Verificado
+  * Paradas de trayectos: añadidas 2x
+
 * Paitilla - Plaza Edison - Vía Brasil 
    
 * Panamá Viejo - Ave. Balboa 
