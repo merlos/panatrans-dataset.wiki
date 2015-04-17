@@ -9,7 +9,7 @@ Panatrans comprende la información de las paradas y rutas de los medios de tran
 ## Reglas y convenciones
 En aras de disponer unos datos coherentes se recomienda seguir las siguientes normas:
 
-### 1. Reglas para los nombres en las rutas
+### Reglas para los nombres en las rutas
 
 Los nombres de las rutas asignados por Metrobus están formadas por bloques separados por guiones. Ej: "Tocumen - Tumba Muerto - Albrook". 
 
@@ -27,14 +27,14 @@ Los __nombres de las rutas estarán capitalizados__, es decir, se usará mayúsc
   * Mal: estacion de metro iglesia del carmen, ESTACIÓN DE METRO IGLESIA DEL CARMEN, Estacion De Metro Iglesia Del Carmen
   * Bien: Estación de Metro Iglesia del Carmen.
 
-#### Rutas de un trayecto dos trayectos.
+### Rutas de un trayecto dos trayectos.
 Existen tres tipos de rutas:
 
  * __Rutas de un sólo trayecto__. Estas rutas comienzan en una parada (A) y terminan otra parada (B), donde se bajan todos los viajeros. Cuando una ruta de un solo trayecto termina, el bus no retorna realiza un trayecto de B a A. Las rutas circulares también se consideran de un único trayecto. Estas rutas comienzan y terminan en la misma parada. Los viajeros no tienen por qué bajarse en una parada.
 
  * __Rutas de dos trayectos__. Se dividen en dos. Hay un tramo que comienza en una parada A y terminan en otra parada B (Trayecto de ida). Al llegar a la parada B, todos los viajeros que haya en el bus se bajan. El segundo trayecto va de la parada B a la parada A. Igualmente, al llegar a la parada A, los viajeros han de bajarse.
 
-### 3. Nombres en las paradas
+### Nombres en las paradas
 Para los nombres de las paradas se seguirán unas convenciones similares a las de las rutas:
 
 * Nombres capitalizados (Ej: Estación de Metro Vía Argentina)
@@ -43,9 +43,9 @@ Para los nombres de las paradas se seguirán unas convenciones similares a las d
 
 Se ha observado que los nombres asignados en los PDF son poco consistentes, es decir, en un PDF una parada aparece un nombre y en otro aparece otro esa misma parada aparece con otro. En este caso se intentará valorar qué PDF / ruta es más nuevo y se le asignará el nombre que tenga en ese PDF.
 
-### 4. Proceso para añadir las paradas a una ruta (a partir de la info que proporciona MiBus)
+## Proceso para añadir las paradas a una ruta (a partir de la info que proporciona MiBus)
 
-Actualmente ya hay algunas rutas que han sido añadidas. Tienes el (estado de cada ruta en esta página)[Estado-Rutas-Metrobus]. Si completas alguno de los pasos aquí mostrados, por favor, actualiza esa página.
+Actualmente ya hay algunas rutas que han sido añadidas. Tienes el [estado de cada ruta en esta página](Estado-Rutas-Metrobus). Si completas alguno de los pasos aquí mostrados, por favor, actualiza esa página.
 
 MiBus facilita una serie de PDFs con la información de las rutas. Los PDF de las rutas se pueden ver en http://www.mibus.com.pa/rutas/. En gran parte de las rutas, se ha podido añadir este PDF como una capa superpuesta sobre el mapa en la web (no siempre con una excelente calidad). Puedes activarlo pinchando sobre el icono PDF que aparece al seleccionar una ruta. 
 
@@ -53,7 +53,6 @@ A veces, el enlace dentro de la web de rutas de mibus a un PDF (http://www.mibus
 * http://www.mibus.com.pa/wp-content/uploads/2014/05/
 * http://www.mibus.com.pa/wp-content/uploads/2014/02/
 
-## Proceso para completar una ruta.
 A la hora de añadir una ruta a te recomendamos seguir estos pasos:
 
 1. Buscar la ruta en http://www.panatrans.org/#/rutas y comprobar en el PDF __qué tipo de ruta es__ (1 trayecto, 2 trayectos) y añadir los trayectos. Si tiene puntos verdes generalmente la ruta tendrá dos trayectos. Si la ruta no existe en , puedes añadirla (pincha sobre el botón azul __añadir ruta__).
