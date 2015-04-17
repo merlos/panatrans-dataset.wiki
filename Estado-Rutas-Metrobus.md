@@ -64,8 +64,7 @@ Ejemplo:
   * stops: revisado paradas existen
   * stop_sequences: añadidos 1x
 
-* Chilibre - Autopista - Albrook [OK]
-  * RENOMBRADA => __Albrook - Autopista - Chilibre__ 
+* __Chilibre - Autopista - Albrook [OK]__
   * trips: 2x (no seguro)
   * stops: añadidas (las de la zona de Chilibre no están muy claras...)
   * stop_sequences: añadidos 2x trayectos.
@@ -87,7 +86,7 @@ Ejemplo:
   * stops: revisado paradas existen
   * stop_sequences: añadidos 1x
 
-* Concepción - Circular 
+* __Concepción - Circular [OK]__
   * trips: 1x (Circular)
   * stops: revisado paradas existen
   * stop_sequences: añadidos 1x
@@ -153,17 +152,25 @@ Ejemplo:
 * Estación La Cabima - Transístmica - Directo - Albrook 
 * Estación La Cabima - Tumba Muerto - Directo - Albrook 
 * Estación La Cabima - Vía España - Directo - Albrook 
-* Estación Marañón - Albrook - Circular 
-* Estación Marañón - Teatro Balboa 
+* Estación Marañón - Albrook - Circular __[OK]__
+  * Trips: Circular 
+  * Stops: revisado paradas existen
+  * stop_sequences: añadidos
+
+* Estación Marañón - Teatro Balboa __[OK]__
+  * Trips: Circular 
+  * Stops: revisado paradas existen
+  * stop_sequences: añadidos
+
 * Estación Parador - Don Bosco - Corredor Sur - Estación Marañón 
 * Estación Parador - Llano Bonito - Corredor Sur - Estación Marañon 
 * Estación Parador - Vía España - Albrook 
-* Estación Vía Argentina – Plaza Edison – El Carmen [OK]
+* Estación Vía Argentina – Plaza Edison – El Carmen __[OK]__
   * trips: 1x circular
   * stops: revisado paradas existen
   * stop_sequences: añadidos
   
-* Estación Vía Argentina – Vía Brasil – Punta Pacífica 
+* Estación Vía Argentina – Vía Brasil – Punta Pacífica __[OK]__
   * trips: 1x circular
   * stops: revisado paradas existen
   * stop_sequences: añadidos
@@ -202,16 +209,15 @@ Ejemplo:
 * Mano de Piedra - Vía España - Albrook 
 * Mano de Piedra - Vía España - Plaza Concordia 
 * Multiplaza - Cinta Costera - Mercado de Mariscos 
-* Pacora - Corredor Sur - Albrook [OK]
+* Pacora - Corredor Sur - Albrook __[OK]__
   => Renombrada a "Albrook - Corredor Sur - Pacora"
   * trips: 2x
   * stops: Verificado
   * Paradas de trayectos: añadidas 2x
 
-* Paitilla - Plaza Edison - Vía Brasil 
-   
-* Panamá Viejo - Ave. Balboa 
-   * BORRADA (== Panamá Viejo - Ave. Balboa - Mercado de Mariscos)
+* Paitilla - Plaza Edison - Vía Brasil __[OK]__
+   * trips: 1x circular
+   * stops: verificado
 
 * Panamá Viejo - Ave. Balboa - Albrook 
    * ¿BORRAR? PDF web mal repetido (== Panamá Viejo - Ave. Balboa - Mercado de Mariscos ) 
@@ -231,9 +237,6 @@ Ejemplo:
 * Pedregal - Vía España 
 * Pedregal - Vía España - Albrook 
 * Pedregal - Vía España - Plaza Concordia 
-* Punta Pacífica - Vía Brasil - Estación Vía Argentina 
-   * BORRAR (== Estación Vía Argentina - Vía Brasil - Punta Pacífica)
-   * DUDA ¿Qué pone en el cartel del bus "Vía Argentina" o "Estación Vía Argentina"?
 * Ruta Transfer - Estación Parador - Don Bosco 
 * Ruta Transfer - Estación Parador - Tumba Muerto - Albrook 
 * Ruta Transfer - Estación Parador - Vía España - Albrook 
@@ -264,8 +267,7 @@ Ejemplo:
 * Santa Librada - Vía España 
 * Santa Librada - Vía España - Albrook 
 * Santa Librada - Vía España - Plaza Concordia 
-* Tocumen - Corredor Sur - Albrook 
-  * => RENOMBRADA a __"Albrook - Corredor Sur - Tocumen"__
+* Tocumen - Corredor Sur - Albrook __[OK]__
   * trips: 2x 
   * stops: revisado paradas existen
   * stop_sequences: añadidos
@@ -301,11 +303,14 @@ Ejemplo:
 * Veranillo - Vía España 
 * Veranillo - Vía España - Albrook 
 * Veranillo - Vía España - Plaza Concordia 
-* Vía España - Federico Boyd 
-  * BORRADA (==> Paitilla - Plaza Edison - Vía Brasil)
-
 * Villa Rica - 12 de Octubre - Vía Porras 
 * Villa Rica - Vía España 
 
 ## Rutas eliminadas
 Estas rutas han sido borradas, por estar duplicadas, por no existir, etc..
+* ~~Vía España - Federico Boyd~~
+  * BORRADA (==> Paitilla - Plaza Edison - Vía Brasil)
+* ~~Punta Pacífica - Vía Brasil - Estación Vía Argentina~~ 
+   * BORRADA (== Estación Vía Argentina - Vía Brasil - Punta Pacífica)
+* ~~Panamá Viejo - Ave. Balboa~~
+   * BORRADA (== Panamá Viejo - Ave. Balboa - Mercado de Mariscos)
