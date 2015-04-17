@@ -1,5 +1,5 @@
 # Documentación de Panatrans
-Este wiki recopila documentación útil para aquellos que quieran colaborar con el proyecto www.panatrans.org
+Este wiki recopila documentación útil para aquellos que quieran colaborar con el proyecto www.panatrans.org. Este wiki es totalmente abierto, sólo necesitas tener una cuenta en http://github.com para editarlo.
 
 Actualmente estamos en proceso de asociar a todas las rutas existentes las paradas asociadas. El estado de completitud lo tienes en la página [estado de rutas](Estado-Rutas-Metrobus).
 
