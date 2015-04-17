@@ -38,12 +38,12 @@ Ejemplo:
 * 24 de diciembre - Vía España - Albrook 
 * 24 de diciembre - Vía España - Plaza Concordia 
 * 24 de diciembre interna - circular 
-* Albrook - Amador [OK] 
+* __Albrook - Amador [OK]__ 
   * trips: 2x
   * stops: revisado paradas existen
   * stop_sequences: añadidos 2x
 
-* Albrook - Esclusas de Miraflores [OK]
+* __Albrook - Esclusas de Miraflores [OK]__
   * trips: 2x
   * stops: revisado paradas existen
   * stop_sequences: añadidos 2x
@@ -58,7 +58,7 @@ Ejemplo:
 * Alcalde Díaz - Vía España 
 * Alcalde Díaz - Vía España - Albrook 
 * Alcalde Díaz - Vía España - Plaza Concordia 
-* Calle 12 - Ave. B - Estación Marañón [OK]
+* __Calle 12 - Ave. B - Estación Marañón [OK]__
   * => Renombrado a __Estación de Marañón - Calle 12 - Avenida B__
   * trips: 1x Circular
   * stops: revisado paradas existen
@@ -75,8 +75,6 @@ Ejemplo:
 * Chilibre Interno - Transístmica 
 * Chilibre Interno - Transístmica - Albrook 
 * Chilibre Interno - Transístmica - Cervecería Nacional 
-* Chorrillo - Estación Marañón 
-  * BORRADA (== El Chorrillo - Estación Marañón)
  
 * Ciudad Bolívar - Corredor Norte - Albrook 
 * Ciudad Bolívar - Tumba Muerto 
@@ -114,13 +112,13 @@ Ejemplo:
 * El Cangrejo - U. de Panamá - CSS 
   * BORRADA (=> Repetida "Estación Iglesia del Carmen ...)
 
-* El Chorrillo - Estación Marañón [OK]
+* __El Chorrillo - Estación Marañón [OK]__
   * RENOMBRADA ( a "Estación de Marañón - El Chorrillo", primero por donde empieza la ruta)
   * trips: 1x (Circular)
   * stops: revisado paradas existen
   * stop_sequences: añadidos 1x
  
-* El Dorado - Bethania - Av. La Paz  [OK]
+* __El Dorado - Bethania - Av. La Paz  [OK]__
   * RENOMBRADA: El Dorado - Bethanía - Avenida de La Paz
   * trips: 1x (Circular)
   * stops: revisado paradas existen
@@ -139,7 +137,7 @@ Ejemplo:
 * El Valle - Vía España 
 * El Valle - Vía España - Albrook 
 * El Valle - Vía España - Plaza Concordia 
-* Estación del Metro de la Iglesia del Carmen – Universidad de Panamá – El Cangrejo 
+* __Estación del Metro de la Iglesia del Carmen – Universidad de Panamá – El Cangrejo [OK]__
   * trips: 2x
   * stops: revisado paradas existen
   * stop_sequences: añadidos 2x
@@ -152,12 +150,12 @@ Ejemplo:
 * Estación La Cabima - Transístmica - Directo - Albrook 
 * Estación La Cabima - Tumba Muerto - Directo - Albrook 
 * Estación La Cabima - Vía España - Directo - Albrook 
-* Estación Marañón - Albrook - Circular __[OK]__
+* __Estación Marañón - Albrook - Circular [OK]__
   * Trips: Circular 
   * Stops: revisado paradas existen
   * stop_sequences: añadidos
 
-* Estación Marañón - Teatro Balboa __[OK]__
+* __Estación Marañón - Teatro Balboa [OK]__
   * Trips: Circular 
   * Stops: revisado paradas existen
   * stop_sequences: añadidos
@@ -165,12 +163,12 @@ Ejemplo:
 * Estación Parador - Don Bosco - Corredor Sur - Estación Marañón 
 * Estación Parador - Llano Bonito - Corredor Sur - Estación Marañon 
 * Estación Parador - Vía España - Albrook 
-* Estación Vía Argentina – Plaza Edison – El Carmen __[OK]__
+* __Estación Vía Argentina – Plaza Edison – El Carmen [OK]__
   * trips: 1x circular
   * stops: revisado paradas existen
   * stop_sequences: añadidos
   
-* Estación Vía Argentina – Vía Brasil – Punta Pacífica __[OK]__
+* __Estación Vía Argentina – Vía Brasil – Punta Pacífica [OK]__
   * trips: 1x circular
   * stops: revisado paradas existen
   * stop_sequences: añadidos
@@ -209,13 +207,12 @@ Ejemplo:
 * Mano de Piedra - Vía España - Albrook 
 * Mano de Piedra - Vía España - Plaza Concordia 
 * Multiplaza - Cinta Costera - Mercado de Mariscos 
-* Pacora - Corredor Sur - Albrook __[OK]__
-  => Renombrada a "Albrook - Corredor Sur - Pacora"
+* __Pacora - Corredor Sur - Albrook [OK]__
   * trips: 2x
   * stops: Verificado
   * Paradas de trayectos: añadidas 2x
 
-* Paitilla - Plaza Edison - Vía Brasil __[OK]__
+* __Paitilla - Plaza Edison - Vía Brasil [OK]__
    * trips: 1x circular
    * stops: verificado
 
@@ -267,7 +264,7 @@ Ejemplo:
 * Santa Librada - Vía España 
 * Santa Librada - Vía España - Albrook 
 * Santa Librada - Vía España - Plaza Concordia 
-* Tocumen - Corredor Sur - Albrook __[OK]__
+* __Tocumen - Corredor Sur - Albrook [OK]__
   * trips: 2x 
   * stops: revisado paradas existen
   * stop_sequences: añadidos
@@ -314,3 +311,5 @@ Estas rutas han sido borradas, por estar duplicadas, por no existir, etc..
    * BORRADA (== Estación Vía Argentina - Vía Brasil - Punta Pacífica)
 * ~~Panamá Viejo - Ave. Balboa~~
    * BORRADA (== Panamá Viejo - Ave. Balboa - Mercado de Mariscos)
+* ~~Chorrillo - Estación Marañón~~
+  * BORRADA (== El Chorrillo - Estación Marañón)
