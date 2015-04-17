@@ -11,26 +11,24 @@ En aras de disponer unos datos coherentes se recomienda seguir las siguientes no
 
 Los nombres de las rutas asignados por Metrobus están formadas por bloques separados por guiones. Ej: "Tocumen - Tumba Muerto - Albrook". 
 
-Para una mejor legibilidad habrá 1 espacio en blanco a cada lado entre los guiones " - ".
+Para una mejor legibilidad __habrá 1 espacio en blanco a cada lado entre los guiones " - "__.
    * Mal: Tocumen-Tumba Muerto-Albrook
    * Bien: Tocumen - Tumba Muerto - Albrook
 
-Como norma general a una ruta se le asigna el mismo nombre que le ha asignado Metrobus en su web (si es que lo han publicado (a veces tardan varios meses desde que se inicia la ruta hasta que lo citan). Una excepción a esta norma se da en las rutas circulares o en las que solo tiene un trayecto. En este caso, siempre se pondrá el nombre de la estación de la que se parte en primer lugar. Por ejemplo, un nombre de ruta asignado por Metrobus es "Chorrillo - Estación de Marañón", ésta es una ruta circular que sale y termina en la Estación de Marañón. Por tanto, el nombre que le asignaremos en Panatrans será "Estación de Marañón - Chorrillo". 
+__Como norma general a una ruta se le asigna el mismo nombre que le ha asignado Metrobus en su web__ (si es que lo han publicado (a veces tardan varios meses desde que se inicia la ruta hasta que lo citan). 
 
-En los nombres de las rutas se intentará evitar el uso de abreviaturas. Ejemplos:
+En los nombres de las rutas se intentará __evitar el uso de abreviaturas__. Ejemplos:
    * Mal: U de Panamá, Est. M. Iglesia del Carmen
    * Bien: Universidad de Panamá, Estación de Metro Iglesia del Carmen. 
 
-Los nombres de las rutas estarán capitalizadas, es decir, se usará mayúscula en la primera letra de cada palabra a excepción de artículos, preposiciones, etc. También se utilizarán las tildes. Ejemplos:
+Los __nombres de las rutas estarán capitalizados__, es decir, se usará mayúscula en la primera letra de cada palabra a excepción de artículos, preposiciones, etc. También se utilizarán las tildes. Ejemplos:
   * Mal: estacion de metro iglesia del carmen, ESTACIÓN DE METRO IGLESIA DEL CARMEN, Estacion De Metro Iglesia Del Carmen
   * Bien: Estación de Metro Iglesia del Carmen.
 
-#### Rutas de un trayecto, circular o dos trayectos.
+#### Rutas de un trayecto dos trayectos.
 Existen tres tipos de rutas:
 
- * __Rutas de un sólo trayecto__. Estas rutas comienzan en una parada (A) y terminan otra parada (B), donde se bajan todos los viajeros. Cuando una ruta de un solo trayecto termina, el bus no retorna realiza un trayecto de B a A.
-
- * __Rutas circulares__. Se podría decir que estas rutas comienzan y terminan en la misma parada. Los viajeros no tienen por qué bajarse en una parada.
+ * __Rutas de un sólo trayecto__. Estas rutas comienzan en una parada (A) y terminan otra parada (B), donde se bajan todos los viajeros. Cuando una ruta de un solo trayecto termina, el bus no retorna realiza un trayecto de B a A. Las rutas circulares también se consideran de un único trayecto. Estas rutas comienzan y terminan en la misma parada. Los viajeros no tienen por qué bajarse en una parada.
 
  * __Rutas de dos trayectos__. Se dividen en dos. Hay un tramo que comienza en una parada A y terminan en otra parada B (Trayecto de ida). Al llegar a la parada B, todos los viajeros que haya en el bus se bajan. El segundo trayecto va de la parada B a la parada A. Igualmente, al llegar a la parada A, los viajeros han de bajarse.
 
@@ -52,7 +50,7 @@ Si el enlace dentro de la web de mibus está mal. Se puede buscar el PDF en:
 
 Normalmente el proceso para completar una ruta será:
 
-1. Comprobar qué tipo de ruta es (circular, 1 trayecto, 2 trayectos) y añadir los trayectos
+1. Comprobar qué tipo de ruta es (1 trayecto, 2 trayectos) y añadir los trayectos. Si la ruta no existe pinchar sobre añadir ruta en la página de rutas.
 2. Revisar que todas las paradas de la ruta ya existen en la base de datos:
    1. Añadir la primera parada a un trip de la ruta (esto se hace para que se muestre el trayecto en la barra lateral cuando se selecciona la parada)
    2. Seleccionar la parada añadida a la ruta y pinchar sobre el icono PDF (Probablemente haya que recargar la página antes de añadir el PDF)
