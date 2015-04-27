@@ -1,4 +1,4 @@
-En esta página __se resume el estado de las rutas__ de la web www.panatrans.org
+En esta página __se resume el estado de las rutas__ de la web www.panatrans.org respecto a los PDF de mibus.com.pa
 
 #### Plantilla de tareas para una ruta
 Plantilla de tareas para una ruta (quitar los corchetes una vez se le asigne un valor y poner en negrita el valor):
@@ -23,18 +23,41 @@ Ejemplo:
 
 ## Rutas
 
-* Gran Estación - Vía España - Albrook 
+* __[1] Gran Estación - Vía España - Albrook OK__
   * trips: 2x
-  * stops: [no revisado | revisado paradas existen]
-  * stop_sequences: [pendientes|añadidos ida | añadidos retorno]
+  * stops: Ok
+  * stop_sequences: añadidas
 
-* 24 de diciembre - Transístmica 
-* 24 de diciembre - Transístmica - Albrook 
+* __[2] 24 de diciembre - Transístmica [OK]__
+  * trips: 1x
+  * stops: ok
+  * stop_sequences subidos
+* __[3] 24 de diciembre - Transístmica - Albrook [OK]__ 
 * 24 de diciembre - Transístmica - Cervecería Nacional 
-* 24 de diciembre - Tumba Muerto 
-* 24 de diciembre - Tumba Muerto - Albrook 
-* 24 de diciembre - Tumba Muerto - Cervecería Nacional 
+  * trips: 1x
+  * stops: ok
+  * stop_sequences: subidos
+
+* __[4] 24 de diciembre - Tumba Muerto [OK]__
+  * trips: 1x
+  * stops: ok
+  * stop_sequences: subidos
+
+* __[5] 24 de diciembre - Tumba Muerto - Albrook [OK]__
+  * trips: 1x
+  * stops: ok
+  * stop_sequences: añadidos
+
+* __[6]24 de diciembre - Tumba Muerto - Cervecería Nacional [OK]__
+   * RENOMBRADO A __Cervecería Nacional - 24 de diciembre - Tumba Muerto__
+   * trips: 1x
+   * stops: revisado
+   * stops_sequences: añadidos
+
 * 24 de diciembre - Vía España 
+   * 
+   *
+   *
 * 24 de diciembre - Vía España - Albrook 
 * 24 de diciembre - Vía España - Plaza Concordia 
 * 24 de diciembre interna - circular 
@@ -106,7 +129,9 @@ Ejemplo:
 * Don Bosco - Transístmica 
 * Don Bosco - Transístmica - Albrook 
 * Don Bosco - Transístmica - Cervecería Nacional 
-* Don Bosco - Vía España 
+* __[48] Don Bosco - Vía España [OK]__ 
+   * añadidas paradas de ruta
+
 * Don Bosco - Vía España - Albrook 
 * Don Bosco - Vía España - Plaza Concordia 
 * El Cangrejo - U. de Panamá - CSS 
