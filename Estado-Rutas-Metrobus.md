@@ -66,18 +66,15 @@ Ejemplo:
    * trips: circular
    * añadidas paradas y secuencia de paradas
  
-* __Albrook - Amador [OK]__ 
+* __[12] Albrook - Amador [OK]__ 
   * trips: 2x
   * stops: revisado paradas existen
   * stop_sequences: añadidos 2x
 
-* __Albrook - Esclusas de Miraflores [OK]__
+* __[13] Albrook - Esclusas de Miraflores [OK]__
   * trips: 2x
   * stops: revisado paradas existen
   * stop_sequences: añadidos 2x
-
-* Albrook - Vía España - Balboa 
-  => BORRADA PDF en mibus.com.pa mal. Aparece el de amador.
 
 * Alcalde Díaz - Corredor Norte - Albrook
  
@@ -87,10 +84,14 @@ Ejemplo:
  * => RENOMBRADO A "Cervecería Nacional - Transístimica - Alcalde Díaz"
  * Añadidas paradas y secuencia
 
-* Alcalde Díaz - Vía España 
+* __[19] Alcalde Díaz - Vía España [OK]__
+  * añadidas paradas y secuencia 
 
-* Alcalde Díaz - Vía España - Albrook 
-* Alcalde Díaz - Vía España - Plaza Concordia 
+* Alcalde Díaz - Vía España - Albrook
+   
+* __[21] Alcalde Díaz - Vía España - Plaza Concordia [OK]__ 
+  * 1 trip, añadidas paradas y secuencia
+
 * __Calle 12 - Ave. B - Estación Marañón [OK]__
   * => Renombrado a __Estación de Marañón - Calle 12 - Avenida B__
   * trips: 1x Circular
@@ -144,8 +145,6 @@ Ejemplo:
 
 * Don Bosco - Vía España - Albrook 
 * Don Bosco - Vía España - Plaza Concordia 
-* El Cangrejo - U. de Panamá - CSS 
-  * BORRADA (=> Repetida "Estación Iglesia del Carmen ...)
 
 * __El Chorrillo - Estación Marañón [OK]__
   * RENOMBRADA ( a "Estación de Marañón - El Chorrillo", primero por donde empieza la ruta)
@@ -340,6 +339,11 @@ Ejemplo:
 
 ## Rutas eliminadas
 Estas rutas han sido borradas, por estar duplicadas, por no existir, etc..
+
+** ~~[14] Albrook - Vía España - Balboa~~ 
+  * BORRADA PDF en mibus.com.pa mal. Aparece el de amador.
+* ~~El Cangrejo - U. de Panamá - CSS~~
+  * BORRADA (=> Repetida "Estación Iglesia del Carmen ...)
 * ~~Vía España - Federico Boyd~~
   * BORRADA (==> Paitilla - Plaza Edison - Vía Brasil)
 * ~~Punta Pacífica - Vía Brasil - Estación Vía Argentina~~ 
