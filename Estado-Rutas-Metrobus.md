@@ -54,13 +54,18 @@ Ejemplo:
    * stops: revisado
    * stops_sequences: añadidos
 
-* 24 de diciembre - Vía España 
-   * 
-   *
-   *
-* 24 de diciembre - Vía España - Albrook 
-* 24 de diciembre - Vía España - Plaza Concordia 
-* 24 de diciembre interna - circular 
+* __[7] 24 de diciembre - Vía España [OK]__
+   * añadida 
+* __[8] 24 de diciembre - Vía España - Albrook [OK]__
+   * añadida
+   
+* __[9] 24 de diciembre - Vía España - Plaza Concordia [OK]__
+   * añadida
+
+* __[11] 24 de diciembre interna - circular [OK]__
+   * trips: circular
+   * añadidas paradas y secuencia de paradas
+ 
 * __Albrook - Amador [OK]__ 
   * trips: 2x
   * stops: revisado paradas existen
@@ -72,13 +77,18 @@ Ejemplo:
   * stop_sequences: añadidos 2x
 
 * Albrook - Vía España - Balboa 
-  => PDF en mibus.com.pa mal. Aparece el de amador.
+  => BORRADA PDF en mibus.com.pa mal. Aparece el de amador.
 
-* Alcalde Díaz - Corredor Norte - Albrook 
+* Alcalde Díaz - Corredor Norte - Albrook
+ 
 * Alcalde Díaz - Transístmica 
 * Alcalde Díaz - Transístmica - Albrook 
-* Alcalde Díaz - Transístmica - Cervecería Nacional 
+* __[18] Alcalde Díaz - Transístmica - Cervecería Nacional [OK]__
+ * => RENOMBRADO A "Cervecería Nacional - Transístimica - Alcalde Díaz"
+ * Añadidas paradas y secuencia
+
 * Alcalde Díaz - Vía España 
+
 * Alcalde Díaz - Vía España - Albrook 
 * Alcalde Díaz - Vía España - Plaza Concordia 
 * __Calle 12 - Ave. B - Estación Marañón [OK]__
