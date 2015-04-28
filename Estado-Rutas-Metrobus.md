@@ -339,16 +339,27 @@ Ejemplo:
 * Torrijos Carter – Vía España - Plaza Concordia 
 * Transfer - Alcalde Díaz - Gran Estación  
 * Transfer - Chilibre - Gran Estación 
-* Veranillo - Transístmica 
-* Veranillo - Transístmica - Albrook 
-* Veranillo - Transístmica - Cervecería Nacional 
+
+* __[185] Veranillo - Transístmica [OK]__
+  * 1 trayecto, añadidas paradas y secuencia de paradas
+
+* __[186] Veranillo - Transístmica - Albrook [OK]__
+  * 2 trayectos, añadidas paradas y secuencia de paradas
+
+* __[187] Veranillo - Transístmica - Cervecería Nacional [OK]__
+  * => RENOMBRADA a "Cervecería Nacional - Transístmica - Veranillo"
+  * 1 trayecto, añadidas paradas y secuencia de paradas
+
 * Veranillo - Tumba Muerto 
 * Veranillo - Tumba Muerto - Albrook 
 * Veranillo - Tumba Muerto - Cervecería Nacional 
 * Veranillo - Tumba Muerto - Directo - Albrook 
-* Veranillo - Vía España 
+* __[192 Veranillo - Vía España [OK]__ 
+  * 1 trayecto, añadidas paradas, añadida secuencia de paradas
+
 * Veranillo - Vía España - Albrook 
 * Veranillo - Vía España - Plaza Concordia 
+
 * Villa Rica - 12 de Octubre - Vía Porras 
 * Villa Rica - Vía España 
 
