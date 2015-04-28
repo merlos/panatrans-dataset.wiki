@@ -76,10 +76,17 @@ Ejemplo:
   * stops: revisado paradas existen
   * stop_sequences: añadidos 2x
 
-* Alcalde Díaz - Corredor Norte - Albrook
+* 15 Alcalde Díaz - Corredor Norte - Albrook
+  * trips 2x, stops: revisados. 
+  * stop sequences: Añadidos en dirección Alcalde Díaz. PENDIENTES en dirección albrook. No tiene mucho sentido el plano en PDF
  
-* Alcalde Díaz - Transístmica 
+* __[16] Alcalde Díaz - Transístmica__
+  * RENOMBRADA a Transístimica - Alcalde Díaz (destino primero)
+  * Ruta de 1 trayecto, añadidas paradas y secuencia, 
+
 * Alcalde Díaz - Transístmica - Albrook 
+  * Ruta de 2 trayectos, añadidas las paradas en dirección Alcalde Díaz.Pendientes en dirección Albrook. No se entiende bien el plano en PDF.
+
 * __[18] Alcalde Díaz - Transístmica - Cervecería Nacional [OK]__
  * => RENOMBRADO A "Cervecería Nacional - Transístimica - Alcalde Díaz"
  * Añadidas paradas y secuencia
@@ -103,60 +110,46 @@ Ejemplo:
   * stops: añadidas (las de la zona de Chilibre no están muy claras...)
   * stop_sequences: añadidos 2x trayectos.
  
-* Chilibre - Transístmica 
 * Chilibre - Transístmica - Albrook 
 * Chilibre Interno - Autopista - Albrook 
 * Chilibre Interno - Transístmica 
 * Chilibre Interno - Transístmica - Albrook 
 * Chilibre Interno - Transístmica - Cervecería Nacional 
  
-* Ciudad Bolívar - Corredor Norte - Albrook 
+* __[31] Ciudad Bolívar - Corredor Norte - Albrook [OK]__ 
+ * trips: 2x, paradas añadidas. sequencia de paradas añadidas 2x direcciones.
+
 * Ciudad Bolívar - Tumba Muerto 
-* Ciudad Bolívar - Tumba Muerto - Cervecería Nacional 
-* Ciudad del Saber - Albrook [OK]
-  * trips: 1x (no circular)
-  * stops: revisado paradas existen
-  * stop_sequences: añadidos 1x
 
-* __Concepción - Circular [OK]__
-  * trips: 1x (Circular)
-  * stops: revisado paradas existen
-  * stop_sequences: añadidos 1x
+* __[33] Ciudad Bolívar - Tumba Muerto - Cervecería Nacional [OK]__
+  * trips 1x, paradas añadidas, sequencia de paradas añadidas 2x direcciones.
 
+* __[34] Ciudad del Saber - Albrook [OK] __
+  * trips: 1x (no circular), stops: revisado paradas existen, stop_sequences: añadidos 1x
+
+* __[35] Concepción - Circular [OK]__
+  * trips: 1x (Circular), stops: revisado paradas existen, stop_sequences: añadidos 1x
 
 * Concepción - Via España 
 * Concepción - Vía España - Albrook 
 * Concepción - Vía España - Plaza Concordia 
-* Corredor Norte - El Valle - Albrook 
-* Corredor Norte - Los Andes - Albrook 
-* Corredor Norte - Mano de Piedra - Albrook 
-* Corredor Norte - Torrijos Carter - Albrook 
-* Corredor Sur - Don Bosco - Mercado del Marisco 
-* Corredor Sur - Felipillo - Albrook 
-* Corredor Sur - Pacora - Albrook 
- * => REPETIDA (Pacora - Corredor Sur - Albrook)
-* Corredor Sur - San Pedro - Ancón 
 * Don Bosco - Corredor Sur - Estación Marañón 
 * Don Bosco - Transístmica 
 * Don Bosco - Transístmica - Albrook 
 * Don Bosco - Transístmica - Cervecería Nacional 
 * __[48] Don Bosco - Vía España [OK]__ 
-   * añadidas paradas de ruta
+   * 1 trip, añadidas paradas de ruta
 
 * Don Bosco - Vía España - Albrook 
 * Don Bosco - Vía España - Plaza Concordia 
 
 * __El Chorrillo - Estación Marañón [OK]__
   * RENOMBRADA ( a "Estación de Marañón - El Chorrillo", primero por donde empieza la ruta)
-  * trips: 1x (Circular)
-  * stops: revisado paradas existen
-  * stop_sequences: añadidos 1x
+  * trips: 1x (Circular), stops: revisado paradas existen, stop_sequences: añadidos 1x
  
 * __El Dorado - Bethania - Av. La Paz  [OK]__
   * RENOMBRADA: El Dorado - Bethanía - Avenida de La Paz
-  * trips: 1x (Circular)
-  * stops: revisado paradas existen
-  * stop_sequences: añadidos 1x
+  * trips: 1x (Circular), stops: revisado paradas existen, stop_sequences: añadidos 1x
 
 
 * El Poderoso - Cerro Batea - Mano de Piedra - Transfer 
@@ -232,14 +225,26 @@ Ejemplo:
 * Mañanitas - Vía España 
 * Mañanitas - Vía España - Albrook 
 * Mañanitas - Vía España - Plaza Concordia 
-* Mano de Piedra - Corredor Norte - Albrook 
+
+* __[105] Mano de Piedra - Corredor Norte - Albrook [OK]__
+  * 2 trayectos. Revisado paradas, añadidas secuencia de paradas en las 2 direcciones.
+
 * Mano de Piedra - Transístmica 
-* Mano de Piedra - Transístmica - Albrook 
+
+* __[107] Mano de Piedra - Transístmica - Albrook [OK]__
+  * 2 trayectos, paradas ok, añadidas secuencias 2 direcciones
+
 * Mano de Piedra - Transístmica - Cervecería Nacional 
-* Mano de Piedra - Tumba Muerto - Albrook 
+
+* __[109] Mano de Piedra - Tumba Muerto - Albrook [OK]__
+  * 2 trayectos, paradas ok, añadidas secuencias 2 direcciones
+
 * Mano de Piedra - Vía España 
-* Mano de Piedra - Vía España - Albrook 
+* __[111] Mano de Piedra - Vía España - Albrook [OK]__
+  * 2 trayectos, paradas ok, añadidas secuencias 2 direcciones
+
 * Mano de Piedra - Vía España - Plaza Concordia 
+
 * Multiplaza - Cinta Costera - Mercado de Mariscos 
 * __Pacora - Corredor Sur - Albrook [OK]__
   * trips: 2x
@@ -257,19 +262,29 @@ Ejemplo:
 
 * Panamá Viejo - Vía Porras - Albrook 
 * Parque Real - Corredor Sur - Albrook 
+
 * Pedregal - Corredor Sur - Estación Marañón 
+  * NO TIENE PDF
+
 * Pedregal - Corredor Sur - Melchi 
 * Pedregal - Transístmica 
-* Pedregal - Transístmica - Albrook 
+* __[124]Pedregal - Transístmica - Albrook [OK]__
+   * 2 rutas, paradas ok, secuencia de paradas añadida.
+ 
 * Pedregal - Transístmica - Cervecería Nacional 
 * Pedregal - Tumba Muerto 
-* Pedregal - Tumba Muerto - Albrook 
+* __[127] Pedregal - Tumba Muerto - Albrook [OK]__
+  * 2 rutas, paradas ok, secuencia de paradas añadida
+
 * Pedregal - Tumba Muerto - Cervecería Nacional 
 * Pedregal - Vía España 
-* Pedregal - Vía España - Albrook 
+* __[130] Pedregal - Vía España - Albrook [OK]__
+  * 2 rutas, paradas ok, secuencia de paradas añadida
+
 * Pedregal - Vía España - Plaza Concordia 
 * Ruta Transfer - Estación Parador - Don Bosco 
 * Ruta Transfer - Estación Parador - Tumba Muerto - Albrook 
+
 * Ruta Transfer - Estación Parador - Vía España - Albrook 
 * Ruta Transfer - Estación Parador -Mañanitas 
 * Ruta Transfer - Estación Parador -Tocumen 
@@ -342,6 +357,10 @@ Estas rutas han sido borradas, por estar duplicadas, por no existir, etc..
 
 ** ~~[14] Albrook - Vía España - Balboa~~ 
   * BORRADA PDF en mibus.com.pa mal. Aparece el de amador.
+
+* ~~Chilibre - Transístmica ~~
+  * borrada. Es mismo pdf que chilibre transístimica albrook 
+  
 * ~~El Cangrejo - U. de Panamá - CSS~~
   * BORRADA (=> Repetida "Estación Iglesia del Carmen ...)
 * ~~Vía España - Federico Boyd~~
@@ -352,3 +371,20 @@ Estas rutas han sido borradas, por estar duplicadas, por no existir, etc..
    * BORRADA (== Panamá Viejo - Ave. Balboa - Mercado de Mariscos)
 * ~~Chorrillo - Estación Marañón~~
   * BORRADA (== El Chorrillo - Estación Marañón)
+
+* ~~42 Corredor Norte - El Valle - Albrook ~~
+ * BORRADA => Repetida "El Valle - Corredor Norte - Albrook", no PDF
+* ~~ 40 Corredor Norte - Los Andes - Albrook ~~
+  * BORRADA => Repetida "Los Andes - CN -Alb"
+* ~~ 41 Corredor Norte - Mano de Piedra - Albrook ~~
+  * BORRADA => Repetida " MP - CN - Alb"
+* ~~ 42 Corredor Norte - Torrijos Carter - Albrook ~~
+  * BORRADA => Repetida TC - CN - Alb"
+* ~~43 Corredor Sur - Don Bosco - Mercado del Marisco ~~ 
+  * BORRADA => Repetida Don bosco -CS - Marañón
+* ~~ 45 Corredor Sur - Felipillo - Albrook ~~
+  * BORRADA => Repetida
+* ~~ 46 Corredor Sur - Pacora - Albrook  ~~
+ * => REPETIDA (Pacora - Corredor Sur - Albrook)
+* ~~46 Corredor Sur - San Pedro - Ancón ~~
+
