@@ -157,17 +157,26 @@ Ejemplo:
    * DUDA Trayectos: ¿uno o dos?
    * Paradas de trayectos: Pendiente
 
-* El Valle - Corredor Norte - Albrook 
-* El Valle - Transístmica 
-* El Valle - Transístmica - Albrook 
-* El Valle - Transístmica - Cervecería Nacional 
-* El Valle - Vía España 
-* El Valle - Vía España - Albrook 
-* El Valle - Vía España - Plaza Concordia 
-* __Estación del Metro de la Iglesia del Carmen – Universidad de Panamá – El Cangrejo [OK]__
-  * trips: 2x
-  * stops: revisado paradas existen
-  * stop_sequences: añadidos 2x
+* __[58] El Valle - Corredor Norte - Albrook [OK]__
+  * 2 trayectos, añadidas secuencia de paradas
+
+* [59] El Valle - Transístmica 
+  * 1 trayecto, añadidas las paradas y secuencia de paradas
+
+* __[60] El Valle - Transístmica - Albrook [OK]__
+  * 2 trayectos, añadidas las paradas y secuencia de paradas
+
+* __[61] El Valle - Transístmica - Cervecería Nacional [OK]__
+  * => RENOMBRADA "Cervecería Nacional - Transístmica - El Valle"
+  * 1 trayecto, añadidas paradas y secuencia de paradas
+
+* __[62]El Valle - Vía España [OK]__
+* [63] El Valle - Vía España - Albrook
+   * FALTA EL PDF 2 trayectos
+
+* __[64] El Valle - Vía España - Plaza Concordia [OK]__
+* __[65] Estación del Metro de la Iglesia del Carmen – Universidad de Panamá – El Cangrejo [OK]__
+  * trips: 2x, revisado paradas existen, stop_sequences: añadidos 2x
 
 * Estación La Cabima - Alcalde Díaz - Ciudad Bolívar - Circular 
 * Estación La Cabima - Autopista - Albrook 
@@ -177,10 +186,9 @@ Ejemplo:
 * Estación La Cabima - Transístmica - Directo - Albrook 
 * Estación La Cabima - Tumba Muerto - Directo - Albrook 
 * Estación La Cabima - Vía España - Directo - Albrook 
+
 * __Estación Marañón - Albrook - Circular [OK]__
-  * Trips: Circular 
-  * Stops: revisado paradas existen
-  * stop_sequences: añadidos
+  * Trips: Circular, Stops: revisado paradas existen, stop_sequences: añadidos
 
 * __Estación Marañón - Teatro Balboa [OK]__
   * Trips: Circular 
@@ -196,9 +204,7 @@ Ejemplo:
   * stop_sequences: añadidos
   
 * __Estación Vía Argentina – Vía Brasil – Punta Pacífica [OK]__
-  * trips: 1x circular
-  * stops: revisado paradas existen
-  * stop_sequences: añadidos
+  * trips: 1x circular, stops: revisado paradas existen, stop_sequences: añadidos
   * Paradas IDAAN, Ave Samuel Lewis Confuso => Cuando va Hacia abajo Samuel Lewis, cuando va hacia arriba IDAAN
 
 * Felipillo - Corredor Sur - Albrook 
@@ -240,27 +246,32 @@ Ejemplo:
   * 2 trayectos, paradas ok, añadidas secuencias 2 direcciones
 
 * Mano de Piedra - Vía España 
+
 * __[111] Mano de Piedra - Vía España - Albrook [OK]__
   * 2 trayectos, paradas ok, añadidas secuencias 2 direcciones
 
 * Mano de Piedra - Vía España - Plaza Concordia 
 
-* Multiplaza - Cinta Costera - Mercado de Mariscos 
-* __Pacora - Corredor Sur - Albrook [OK]__
-  * trips: 2x
-  * stops: Verificado
-  * Paradas de trayectos: añadidas 2x
+* [113] Multiplaza - Cinta Costera - Mercado de Mariscos
+   * Esta ruta existe todavía?? 
 
-* __Paitilla - Plaza Edison - Vía Brasil [OK]__
-   * trips: 1x circular
-   * stops: verificado
+* __[114] Pacora - Corredor Sur - Albrook [OK]__
+   trips: 2x, stops: Verificado, Paradas de trayectos: añadidas 2x
 
-* Panamá Viejo - Ave. Balboa - Albrook 
-   * ¿BORRAR? PDF web mal repetido (== Panamá Viejo - Ave. Balboa - Mercado de Mariscos ) 
+* __[115] Paitilla - Plaza Edison - Vía Brasil [OK]__
+   * trips: 1x circular, stops: verificado
 
-* Panamá Viejo - Ave. Balboa - Mercado de Mariscos 
+* [116] Panamá Viejo - Ave. Balboa - Mercado de Mariscos [OK]__
+  * Panamá Viejo - Cinta costera - Mercado de Mariscos 
 
-* Panamá Viejo - Vía Porras - Albrook 
+* __[117] Panamá Viejo - Ave. Balboa - Albrook [OK]__
+   * RENOMBRADO: "Panamá Viejo - Cinta Costera - Albrook"
+   * 2x trayectos, añadidas paradas ambas direcciones. 
+
+* __[119] Panamá Viejo - Vía Porras - Albrook 
+  * 2 trayectos, añadidas 
+  * Parada de Calle 79 no sé bien si es de ida o de vuelta
+
 * Parque Real - Corredor Sur - Albrook 
 
 * Pedregal - Corredor Sur - Estación Marañón 
@@ -378,7 +389,7 @@ Estas rutas han sido borradas, por estar duplicadas, por no existir, etc..
   * BORRADA (==> Paitilla - Plaza Edison - Vía Brasil)
 * ~~Punta Pacífica - Vía Brasil - Estación Vía Argentina~~ 
    * BORRADA (== Estación Vía Argentina - Vía Brasil - Punta Pacífica)
-* ~~Panamá Viejo - Ave. Balboa~~
+* ~~118 Panamá Viejo - Ave. Balboa~~
    * BORRADA (== Panamá Viejo - Ave. Balboa - Mercado de Mariscos)
 * ~~Chorrillo - Estación Marañón~~
   * BORRADA (== El Chorrillo - Estación Marañón)
