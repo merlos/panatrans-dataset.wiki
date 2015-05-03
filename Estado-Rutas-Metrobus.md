@@ -76,9 +76,9 @@ Ejemplo:
   * stops: revisado paradas existen
   * stop_sequences: añadidos 2x
 
-* 15 Alcalde Díaz - Corredor Norte - Albrook
+* __[15 Alcalde Díaz - Corredor Norte - Albrook [OK]__
   * trips 2x, stops: revisados. 
-  * stop sequences: Añadidos en dirección Alcalde Díaz. PENDIENTES en dirección albrook. No tiene mucho sentido el plano en PDF
+  * stop sequences: Añadidos en dirección Alcalde Díaz. No se entiende muy bien PDF
  
 * __[16] Alcalde Díaz - Transístmica__
   * RENOMBRADA a Transístimica - Alcalde Díaz (destino primero)
@@ -130,10 +130,16 @@ Ejemplo:
 * __[35] Concepción - Circular [OK]__
   * trips: 1x (Circular), stops: revisado paradas existen, stop_sequences: añadidos 1x
 
-* Concepción - Via España 
-* Concepción - Vía España - Albrook 
-* Concepción - Vía España - Plaza Concordia 
+* Concepción - Via España
+ 
+* __[37] Concepción - Vía España - Albrook [OK]__
+  * 2 trayectos, añadida secuencia de paradas para ambos trayectos-
+
+* Concepción - Vía España - Plaza Concordia
+ 
 * Don Bosco - Corredor Sur - Estación Marañón 
+ * => RENOMBRADA => Estación Parador - Don Bosco - Corredor Sur - Estación Marañón
+
 * Don Bosco - Transístmica 
 * Don Bosco - Transístmica - Albrook 
 * Don Bosco - Transístmica - Cervecería Nacional 
@@ -195,7 +201,6 @@ Ejemplo:
   * Stops: revisado paradas existen
   * stop_sequences: añadidos
 
-* Estación Parador - Don Bosco - Corredor Sur - Estación Marañón 
 * Estación Parador - Llano Bonito - Corredor Sur - Estación Marañon 
 * Estación Parador - Vía España - Albrook 
 * __Estación Vía Argentina – Plaza Edison – El Carmen [OK]__
@@ -207,9 +212,15 @@ Ejemplo:
   * trips: 1x circular, stops: revisado paradas existen, stop_sequences: añadidos
   * Paradas IDAAN, Ave Samuel Lewis Confuso => Cuando va Hacia abajo Samuel Lewis, cuando va hacia arriba IDAAN
 
-* Felipillo - Corredor Sur - Albrook 
-* Felipillo - Vía España - Albrook 
-* Felipillo - Vía España - Plaza Concordia 
+* __[81] Felipillo - Corredor Sur - Albrook [OK]__
+  * 2 trayectos, añadidas paradas
+
+* __[82] Felipillo - Vía España - Albrook [OK]__
+  * 2 trayectos, añadidas paradas
+
+* __[83] Felipillo - Vía España - Plaza Concordia [OK]__
+  * 1 trayecto, añadidas paradas 
+ 
 * Gran Estación - Santa Librada - Torrijos Carter - Ruta Transfer 
 * Gran Estación - Torrijos Carter - Santa Librada - Ruta Transfer 
 * Gran Estación - Transístmica - Albrook 
@@ -410,3 +421,5 @@ Estas rutas han sido borradas, por estar duplicadas, por no existir, etc..
  * => REPETIDA (Pacora - Corredor Sur - Albrook)
 * ~~46 Corredor Sur - San Pedro - Ancón ~~
 
+* ~~ 76 Estación Parador - Don Bosco - Corredor Sur - Estación Marañón ~~
+ * BORRADA: Es la misma que Don Bosco - Corredor Sur - Estación de Marañón
