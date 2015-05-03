@@ -219,6 +219,7 @@ Ejemplo:
   * 2 trayectos, añadidas paradas
 
 * __[83] Felipillo - Vía España - Plaza Concordia [OK]__
+  * => RENOMBRADA a "Plaza Concordia - Felipillo - Vía España" (destino primero)
   * 1 trayecto, añadidas paradas 
  
 * Gran Estación - Santa Librada - Torrijos Carter - Ruta Transfer 
