@@ -394,8 +394,6 @@ Ejemplo:
   * 1 trayecto, añadidas las paradas. D
   * DUDA: Dónde empieza. Paradas Coco Bay y Calle 79 ¿dirección correcta en mapa?
 
-* Villa Rica - Vía España 
-
 ## Rutas eliminadas
 Estas rutas han sido borradas, por estar duplicadas, por no existir, etc..
 
@@ -434,3 +432,7 @@ Estas rutas han sido borradas, por estar duplicadas, por no existir, etc..
 
 * ~~ 76 Estación Parador - Don Bosco - Corredor Sur - Estación Marañón ~~
  * BORRADA: Es la misma que Don Bosco - Corredor Sur - Estación de Marañón
+
+* ~~[197] Villa Rica - Vía España~~
+  * REPETIDA => igual a 196, Villa Rica - 12 de Octubre - Vía Porras [OK]__ 
+ 
