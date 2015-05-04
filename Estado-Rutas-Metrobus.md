@@ -185,13 +185,19 @@ Ejemplo:
   * trips: 2x, revisado paradas existen, stop_sequences: añadidos 2x
 
 * Estación La Cabima - Alcalde Díaz - Ciudad Bolívar - Circular 
-* Estación La Cabima - Autopista - Albrook 
+* __[67] Estación La Cabima - Autopista - Albrook [OK]__
 * Estación La Cabima - Chilibre Interna - Circular 
-* Estación La Cabima - Corredor Norte - Abrook 
-* Estación La Cabima - Gran Estación 
-* Estación La Cabima - Transístmica - Directo - Albrook 
-* Estación La Cabima - Tumba Muerto - Directo - Albrook 
-* Estación La Cabima - Vía España - Directo - Albrook 
+* __[69] Estación La Cabima - Corredor Norte - Abrook [OK]__ 
+
+* __[70] Estación La Cabima - Gran Estación [OK]__
+  * 2 trayectos, añadida secuencia de paradas
+
+* __[71] Estación La Cabima - Transístmica - Directo - Albrook [OK]__
+  * 2 trayectos, añadidas paradas
+* __[72] Estación La Cabima - Tumba Muerto - Directo - Albrook [OK]__
+  * 2 trayectos, añadidas paradas
+
+* __[73] Estación La Cabima - Vía España - Directo - Albrook [OK]__ 
 
 * __Estación Marañón - Albrook - Circular [OK]__
   * Trips: Circular, Stops: revisado paradas existen, stop_sequences: añadidos
@@ -361,7 +367,8 @@ Ejemplo:
 * Torrijos Carter – Vía España - Albrook 
 * Torrijos Carter – Vía España - Plaza Concordia 
 * Transfer - Alcalde Díaz - Gran Estación  
-* Transfer - Chilibre - Gran Estación 
+* __[184] Transfer - Chilibre - Gran Estación [OK]__
+  * 2 trayectos, añadidas paradas 
 
 * __[185] Veranillo - Transístmica [OK]__
   * 1 trayecto, añadidas paradas y secuencia de paradas
