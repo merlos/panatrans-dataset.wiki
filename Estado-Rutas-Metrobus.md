@@ -390,7 +390,10 @@ Ejemplo:
 * Veranillo - Vía España - Albrook 
 * Veranillo - Vía España - Plaza Concordia 
 
-* Villa Rica - 12 de Octubre - Vía Porras 
+* __[196] Villa Rica - 12 de Octubre - Vía Porras [OK]__
+  * 1 trayecto, añadidas las paradas. D
+  * DUDA: Dónde empieza. Paradas Coco Bay y Calle 79 ¿dirección correcta en mapa?
+
 * Villa Rica - Vía España 
 
 ## Rutas eliminadas
