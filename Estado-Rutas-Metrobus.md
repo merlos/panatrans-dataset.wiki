@@ -21,6 +21,16 @@ Ejemplo:
  * stop_sequences: [pendientes| añadidos 2x | añadidos ida | añadidos retorno]  
  
 
+
+## DUDAS Generales
+
+ * En rutas de Transístimica en dirección Albrook hay una parada "Power Club". No se sabe si existe o no.
+ * En las rutas que pasan por 5 de Mayo ¿Ahora pasan por Marañón sólo o por marañón y después 5 de Mayo?
+ * En las rutas de Vía España hay una parada "Monte Oscuro". En los PDF no se marca como parada...
+ * En las rutas de Vía España hay dos paradas "Ciudad Deportiva Irving Saladino" y "Santa Clara" ¿Son paradas?
+ * Rutas de 24 de Diciembre / La Doña: ¿Cómo ha afectado que ahora exista la Zona Paga de 24 de Diciembre? No sé bien cómo terminan esas rutas.
+ * En rutas que pasan por Estación El Parador, hay que revisar los PDF y las rutas para ver si están bien las rutas que pasan por ahí. En general, las Zonas pagas han afectado a las rutas, pero NO hay información en los PDF
+ 
 ## Rutas
 
 * __[1] Gran Estación - Vía España - Albrook OK__
@@ -181,12 +191,17 @@ Ejemplo:
    * FALTA EL PDF 2 trayectos
 
 * __[64] El Valle - Vía España - Plaza Concordia [OK]__
-* __[65] Estación del Metro de la Iglesia del Carmen – Universidad de Panamá – El Cangrejo [OK]__
-  * trips: 2x, revisado paradas existen, stop_sequences: añadidos 2x
+
+* __[65] Estación del Metro Iglesia del Carmen – Universidad de Panamá – El Cangrejo [OK]__
+  * trips: 1x, paradas
+  * FALTA PDF, aunque sí que existe en la web.
 
 * Estación La Cabima - Alcalde Díaz - Ciudad Bolívar - Circular 
+
 * __[67] Estación La Cabima - Autopista - Albrook [OK]__
+
 * Estación La Cabima - Chilibre Interna - Circular 
+
 * __[69] Estación La Cabima - Corredor Norte - Abrook [OK]__ 
 
 * __[70] Estación La Cabima - Gran Estación [OK]__
@@ -194,6 +209,7 @@ Ejemplo:
 
 * __[71] Estación La Cabima - Transístmica - Directo - Albrook [OK]__
   * 2 trayectos, añadidas paradas
+
 * __[72] Estación La Cabima - Tumba Muerto - Directo - Albrook [OK]__
   * 2 trayectos, añadidas paradas
 
@@ -208,7 +224,9 @@ Ejemplo:
   * stop_sequences: añadidos
 
 * Estación Parador - Llano Bonito - Corredor Sur - Estación Marañon 
+
 * Estación Parador - Vía España - Albrook 
+
 * __Estación Vía Argentina – Plaza Edison – El Carmen [OK]__
   * trips: 1x circular
   * stops: revisado paradas existen
@@ -231,7 +249,11 @@ Ejemplo:
 * Gran Estación - Santa Librada - Torrijos Carter - Ruta Transfer 
 * Gran Estación - Torrijos Carter - Santa Librada - Ruta Transfer 
 * Gran Estación - Transístmica - Albrook 
-* La Doña - Corredor Sur - Albrook 
+
+* __[87] La Doña - Corredor Sur - Albrook [OK]__
+  * 2 trayectos, 
+  * DUDA zona paga 24 Diciembre. No sé bien cómo termina la ruta.
+
 * Los Andes - Corredor Norte - Albrook 
 * Los Andes - Tumba Muerto 
 * Los Andes - Tumba Muerto - Albrook 
@@ -340,28 +362,43 @@ Ejemplo:
 * Santa Librada - Tumba Muerto - Albrook 
 * Santa Librada - Tumba Muerto - Cervecería Nacional 
 * Santa Librada - Vía España 
-* Santa Librada - Vía España - Albrook 
+* __[161] Santa Librada - Vía España - Albrook [OK]__
+  * 2 trayectos, secuencia de paradas añadidas.
+
 * Santa Librada - Vía España - Plaza Concordia 
-* __Tocumen - Corredor Sur - Albrook [OK]__
-  * trips: 2x 
-  * stops: revisado paradas existen
-  * stop_sequences: añadidos
+
+* __[163] Tocumen - Corredor Sur - Albrook [OK]__
+  * trips: 2x, stops: revisado paradas existen, stop_sequences: añadidos
 
 * Tocumen - Transístmica 
-* Tocumen - Transístmica - Albrook 
+
+* __[165] Tocumen - Transístmica - Albrook [OK]__
+  * trips 2x, añadidas secuencia de paradas
+
 * Tocumen - Transístmica - Cervecería Nacional 
 * Tocumen - Tumba Muerto 
-* Tocumen - Tumba Muerto - Albrook 
+
+* __[168]Tocumen - Tumba Muerto - Albrook [OK]__ 
+  * 2 trayectos, secuencia de paradas añadidas
+
 * Tocumen - Tumba Muerto - Cervecería Nacional 
 * Tocumen - Vía España 
+
 * Tocumen - Vía España - Albrook 
+  *
 * Tocumen - Vía España - Plaza Concordia 
 * Torrijos Carter - Transístmica - Cervecería Nacional 
-* Torrijos Carter – Corredor Norte - Albrook 
+* __[174] Torrijos Carter – Corredor Norte - Albrook [OK]__
+  * 2 trayectos, añadida secuencia de paradas
+  * Tiene PDF en la web de mibus pero no funcionó la conversión
+
 * Torrijos Carter – Transístmica 
-* Torrijos Carter – Transístmica - Albrook 
+* __[176] Torrijos Carter – Transístmica - Albrook [OK]__
+  * 2 trayectos, añadida secuencia de paradas
+
 * Torrijos Carter – Tumba Muerto 
 * Torrijos Carter – Tumba Muerto - Albrook 
+
 * Torrijos Carter – Tumba Muerto - Cervecería Nacional 
 * Torrijos Carter – Vía España 
 * Torrijos Carter – Vía España - Albrook 
