@@ -156,8 +156,10 @@ Ejemplo:
 * __[48] Don Bosco - Vía España [OK]__ 
    * 1 trip, añadidas paradas de ruta
 
-* Don Bosco - Vía España - Albrook 
-* Don Bosco - Vía España - Plaza Concordia 
+* __[49] Don Bosco - Vía España - Albrook [OK]__ 
+   * 2 trips, añadidas paradas de ruta
+* __[50] Don Bosco - Vía España - Plaza Concordia [OK]__ 
+   * 2 trips, añadidas paradas de ruta
 
 * __El Chorrillo - Estación Marañón [OK]__
   * RENOMBRADA ( a "Estación de Marañón - El Chorrillo", primero por donde empieza la ruta)
