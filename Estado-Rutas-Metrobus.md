@@ -433,6 +433,29 @@ Ejemplo:
   * 1 trayecto, añadidas las paradas. D
   * DUDA: Dónde empieza. Paradas Coco Bay y Calle 79 ¿dirección correcta en mapa?
 
+* [197] Villa Rica - Vía España 
+
+* [198] Mañanitas - Albrook 
+
+* __[199] Costa del Este - Corredor Sur - Estación de Marañón [OK]__
+   * 2 trayectos
+
+* __[200] Estación de San Isidro - Estación Torrijos Carter__
+   * 1 trayecto, añadidas las paradas?
+   * https://twitter.com/elmetrodepanama/status/631870190146355200
+
+* __[201] Estación de San Isidrio - El Valle [OK]__
+   * 1 trayecto, añadidas las paradas.?
+   * Fuente https://twitter.com/elmetrodepanama/status/632304760540954624
+
+* Estación de San Isidro - Mano de Piedra
+   * 1 trayecto?
+   * Fuente https://twitter.com/elmetrodepanama/status/631870927429459968
+
+* Estación de San Isidrio - Santa Librada
+   * 1 trayecto?
+   
+
 ## Rutas eliminadas
 Estas rutas han sido borradas, por estar duplicadas, por no existir, etc..
 
